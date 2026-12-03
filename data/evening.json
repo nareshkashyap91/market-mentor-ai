@@ -3,20 +3,20 @@
   "momentum_stocks": [
     {
       "symbol": "ZENSARTECH",
-      "close": 551.3,
-      "turnover": 38.12,
-      "vol_expansion": 1.01,
-      "why": "Outperforming market (RSI: 57.6, 1Y CAR: -22.9%), closed 0.6% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.0x volume expansion.",
-      "dma20": 541.91,
-      "dma50": 501.1,
-      "dma100": 493.4,
+      "close": 550.35,
+      "turnover": 39.01,
+      "vol_expansion": 1.03,
+      "why": "Outperforming market (RSI: 57.3, 1Y CAR: -23.1%), closed 0.4% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.0x volume expansion.",
+      "dma20": 541.86,
+      "dma50": 501.08,
+      "dma100": 493.39,
       "dma200": 501.36,
       "dma_aligned": false,
-      "car_1y": -22.9,
-      "rsi": 57.6,
+      "car_1y": -23.1,
+      "rsi": 57.3,
       "momentum_intelligence": {
         "symbol": "ZENSARTECH",
-        "close": 551.3,
+        "close": 550.35,
         "direction": "LONG",
         "setup_name": "52-Week High Breakout",
         "momentum_quality_score": 74.0,
@@ -40,10 +40,10 @@
           "pv_relationship": "Price \u2193 + Volume \u2193 (Normal Pullback)"
         },
         "relative_strength_info": {
-          "rs_score": 4.5,
+          "rs_score": 4.3,
           "rs_classification": "VERY WEAK",
           "outperforming_nifty": false,
-          "rs_nifty_diff_pct": -37.9
+          "rs_nifty_diff_pct": -38.1
         },
         "price_action_info": {
           "pattern_name": "52-Week High Breakout",
@@ -62,7 +62,7 @@
           "extension_status": "NORMAL",
           "penalty": 0,
           "recommendation": "ACTIONABLE ENTRY ZONE",
-          "dist_ema20_atr": 0.85,
+          "dist_ema20_atr": 0.77,
           "dist_vwap_pct": 0.0
         },
         "market_regime_info": {
@@ -72,19 +72,19 @@
           "regime_action": "FAVOR LONG MOMENTUM SETUPS"
         },
         "entry_plan": {
-          "entry_zone_str": "\u20b9551.30 - \u20b9560.12",
-          "entry_min": 551.3,
-          "entry_max": 560.12,
-          "confirmation_condition": "15-minute candle closes above \u20b9556.81 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 540.27
+          "entry_zone_str": "\u20b9550.35 - \u20b9559.16",
+          "entry_min": 550.35,
+          "entry_max": 559.16,
+          "confirmation_condition": "15-minute candle closes above \u20b9555.85 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 539.34
         },
         "risk_plan": {
-          "entry_price": 551.3,
-          "stop_loss": 540.27,
-          "target1": 567.84,
-          "target2": 578.88,
-          "target3": 595.42,
-          "risk_per_share": 11.03,
+          "entry_price": 550.35,
+          "stop_loss": 539.34,
+          "target1": 566.86,
+          "target2": 577.88,
+          "target3": 594.39,
+          "risk_per_share": 11.01,
           "rrr_t1": 1.5,
           "rrr_t2": 2.5,
           "rrr_acceptable": true
@@ -93,17 +93,17 @@
           "trading_capital": 100000.0,
           "risk_pct": 1.0,
           "max_risk_amount": 1000.0,
-          "risk_per_share": 11.03,
+          "risk_per_share": 11.01,
           "quantity": 90,
-          "capital_required": 49617.0,
-          "max_loss": 992.7
+          "capital_required": 49531.5,
+          "max_loss": 990.9
         },
         "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9570.05, CHASE TRADE - AVOID. Wait for pullback to \u20b9556.81 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9551.30 - \u20b9556.81 on 15m candle close above \u20b9556.81 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b9540.27, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 570.05,
-          "invalidation_level": 540.27
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9569.07, CHASE TRADE - AVOID. Wait for pullback to \u20b9555.85 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9550.35 - \u20b9555.85 on 15m candle close above \u20b9555.85 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b9539.34, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 569.07,
+          "invalidation_level": 539.34
         },
         "event_risk_info": {
           "event_risk_level": "LOW",
