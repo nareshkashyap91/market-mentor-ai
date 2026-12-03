@@ -2,12 +2,142 @@
   "date": "03-Dec-2026",
   "momentum_stocks": [
     {
+      "symbol": "CHOICEIN",
+      "close": 771.0,
+      "turnover": 117.78,
+      "vol_expansion": 2.18,
+      "why": "Outperforming market (RSI: 63.1, 1Y CAR: -4.9%), closed 0.1% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 2.2x volume expansion.",
+      "dma20": 745.99,
+      "dma50": 737.63,
+      "dma100": 766.52,
+      "dma200": 731.38,
+      "dma_aligned": false,
+      "car_1y": -4.9,
+      "rsi": 63.1,
+      "momentum_intelligence": {
+        "symbol": "CHOICEIN",
+        "close": 771.0,
+        "direction": "LONG",
+        "setup_name": "52-Week High Breakout",
+        "momentum_quality_score": 83.0,
+        "trade_setup_score": 71.0,
+        "momentum_grade": "A (STRONG)",
+        "trade_setup_grade": "B (MODERATE)",
+        "trend_info": {
+          "trend_classification": "BULLISH TREND",
+          "trend_score": 12,
+          "dma_aligned": false,
+          "above_all_dmas": true,
+          "below_all_dmas": false,
+          "dma_compression": true,
+          "dma_spread_pct": 1.89
+        },
+        "momentum_info": {
+          "momentum_classification": "VERY STRONG",
+          "momentum_score": 10,
+          "rvol_label": "Exceptional (>2.0)",
+          "rvol_score": 15,
+          "pv_relationship": "Price \u2191 + Volume \u2191 (Accumulation Proxy)"
+        },
+        "relative_strength_info": {
+          "rs_score": 26.1,
+          "rs_classification": "VERY WEAK",
+          "outperforming_nifty": false,
+          "rs_nifty_diff_pct": -19.9
+        },
+        "price_action_info": {
+          "pattern_name": "52-Week High Breakout",
+          "price_action_score": 15,
+          "proximity_status": "52W BREAKOUT",
+          "dist_52w_high_pct": 0.99,
+          "vwap_reclaim": false
+        },
+        "breakout_quality": {
+          "breakout_quality": "A BREAKOUT",
+          "breakout_score": 12,
+          "candle_strength": 0.67,
+          "atr_expansion": true
+        },
+        "extension_info": {
+          "extension_status": "EXTENDED",
+          "penalty": 12,
+          "recommendation": "CAUTION (REQUIRE TIGHT ENTRY)",
+          "dist_ema20_atr": 1.62,
+          "dist_vwap_pct": 0.0
+        },
+        "market_regime_info": {
+          "market_regime": "\ud83d\udfe2 BULLISH_TRENDING",
+          "regime_confidence": 75.0,
+          "market_alignment_score": 10,
+          "regime_action": "FAVOR LONG MOMENTUM SETUPS"
+        },
+        "entry_plan": {
+          "entry_zone_str": "\u20b9771.00 - \u20b9783.34",
+          "entry_min": 771.0,
+          "entry_max": 783.34,
+          "confirmation_condition": "15-minute candle closes above \u20b9778.71 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 755.58
+        },
+        "risk_plan": {
+          "entry_price": 771.0,
+          "stop_loss": 755.58,
+          "target1": 794.13,
+          "target2": 809.55,
+          "target3": 832.68,
+          "risk_per_share": 15.42,
+          "rrr_t1": 1.5,
+          "rrr_t2": 2.5,
+          "rrr_acceptable": true
+        },
+        "position_sizing": {
+          "trading_capital": 100000.0,
+          "risk_pct": 1.0,
+          "max_risk_amount": 1000.0,
+          "risk_per_share": 15.42,
+          "quantity": 64,
+          "capital_required": 49344.0,
+          "max_loss": 986.88
+        },
+        "scenarios": {
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9797.21, CHASE TRADE - AVOID. Wait for pullback to \u20b9778.71 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9771.00 - \u20b9778.71 on 15m candle close above \u20b9778.71 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b9755.58, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 797.21,
+          "invalidation_level": 755.58
+        },
+        "event_risk_info": {
+          "event_risk_level": "LOW",
+          "event_penalty": 0,
+          "event_risk_reason": "Low Event Risk: Clean Corporate Calendar"
+        },
+        "guardrail_eval": {
+          "is_no_trade": false,
+          "no_trade_reasons": [],
+          "no_trade_summary": "PASSED ALL RISK GUARDRAILS"
+        },
+        "status": "CANDIDATE",
+        "ai_explanation": {
+          "why_selected": [
+            "DMA Alignment: BULLISH TREND",
+            "Volume Confirmation: RVOL Exceptional (>2.0)",
+            "Relative Strength: VERY WEAK vs NIFTY 50",
+            "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
+            "Price-Volume Behavior: Price \u2191 + Volume \u2191 (Accumulation Proxy)",
+            "Acceptable Risk-Reward: 1.50 RRR to Target 1"
+          ],
+          "key_risks": [
+            "Near 52W Overhead Resistance (1.0% below 52W High)"
+          ]
+        }
+      }
+    },
+    {
       "symbol": "CIPLA",
-      "close": 1459.7,
-      "turnover": 595.69,
-      "vol_expansion": 1.93,
-      "why": "Outperforming market (RSI: 63.9, 1Y CAR: -3.3%), closed 0.8% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.9x volume expansion.",
-      "dma20": 1420.04,
+      "close": 1460.0,
+      "turnover": 654.51,
+      "vol_expansion": 2.08,
+      "why": "Outperforming market (RSI: 63.9, 1Y CAR: -3.3%), closed 0.7% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 2.1x volume expansion.",
+      "dma20": 1420.05,
       "dma50": 1378.47,
       "dma100": 1401.58,
       "dma200": 1365.38,
@@ -16,11 +146,11 @@
       "rsi": 63.9,
       "momentum_intelligence": {
         "symbol": "CIPLA",
-        "close": 1459.7,
+        "close": 1460.0,
         "direction": "LONG",
         "setup_name": "52-Week High Breakout",
-        "momentum_quality_score": 81.0,
-        "trade_setup_score": 81.0,
+        "momentum_quality_score": 83.0,
+        "trade_setup_score": 83.0,
         "momentum_grade": "A (STRONG)",
         "trade_setup_grade": "A (STRONG)",
         "trend_info": {
@@ -35,8 +165,8 @@
         "momentum_info": {
           "momentum_classification": "VERY STRONG",
           "momentum_score": 10,
-          "rvol_label": "Strong (1.5-2.0)",
-          "rvol_score": 13,
+          "rvol_label": "Exceptional (>2.0)",
+          "rvol_score": 15,
           "pv_relationship": "Price \u2191 + Volume \u2191 (Accumulation Proxy)"
         },
         "relative_strength_info": {
@@ -62,7 +192,7 @@
           "extension_status": "NORMAL",
           "penalty": 0,
           "recommendation": "ACTIONABLE ENTRY ZONE",
-          "dist_ema20_atr": 1.36,
+          "dist_ema20_atr": 1.37,
           "dist_vwap_pct": 0.0
         },
         "market_regime_info": {
@@ -72,19 +202,19 @@
           "regime_action": "FAVOR LONG MOMENTUM SETUPS"
         },
         "entry_plan": {
-          "entry_zone_str": "\u20b91459.70 - \u20b91483.05",
-          "entry_min": 1459.7,
-          "entry_max": 1483.05,
-          "confirmation_condition": "15-minute candle closes above \u20b91474.30 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 1430.51
+          "entry_zone_str": "\u20b91460.00 - \u20b91483.36",
+          "entry_min": 1460.0,
+          "entry_max": 1483.36,
+          "confirmation_condition": "15-minute candle closes above \u20b91474.60 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 1430.8
         },
         "risk_plan": {
-          "entry_price": 1459.7,
-          "stop_loss": 1430.51,
-          "target1": 1503.48,
-          "target2": 1532.68,
-          "target3": 1576.46,
-          "risk_per_share": 29.19,
+          "entry_price": 1460.0,
+          "stop_loss": 1430.8,
+          "target1": 1503.8,
+          "target2": 1533.0,
+          "target3": 1576.8,
+          "risk_per_share": 29.2,
           "rrr_t1": 1.5,
           "rrr_t2": 2.5,
           "rrr_acceptable": true
@@ -93,17 +223,17 @@
           "trading_capital": 100000.0,
           "risk_pct": 1.0,
           "max_risk_amount": 1000.0,
-          "risk_per_share": 29.19,
+          "risk_per_share": 29.2,
           "quantity": 34,
-          "capital_required": 49629.8,
-          "max_loss": 992.46
+          "capital_required": 49640.0,
+          "max_loss": 992.8
         },
         "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b91509.32, CHASE TRADE - AVOID. Wait for pullback to \u20b91474.30 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b91459.70 - \u20b91474.30 on 15m candle close above \u20b91474.30 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b91430.51, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 1509.32,
-          "invalidation_level": 1430.51
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b91509.64, CHASE TRADE - AVOID. Wait for pullback to \u20b91474.60 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b91460.00 - \u20b91474.60 on 15m candle close above \u20b91474.60 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b91430.80, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 1509.64,
+          "invalidation_level": 1430.8
         },
         "event_risk_info": {
           "event_risk_level": "LOW",
@@ -119,268 +249,8 @@
         "ai_explanation": {
           "why_selected": [
             "DMA Alignment: BULLISH TREND",
-            "Volume Confirmation: RVOL Strong (1.5-2.0)",
+            "Volume Confirmation: RVOL Exceptional (>2.0)",
             "Relative Strength: VERY WEAK vs NIFTY 50",
-            "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
-            "Price-Volume Behavior: Price \u2191 + Volume \u2191 (Accumulation Proxy)",
-            "Acceptable Risk-Reward: 1.50 RRR to Target 1"
-          ],
-          "key_risks": [
-            "Near 52W Overhead Resistance (1.0% below 52W High)"
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "CHOICEIN",
-      "close": 773.05,
-      "turnover": 95.24,
-      "vol_expansion": 1.84,
-      "why": "Outperforming market (RSI: 63.9, 1Y CAR: -4.7%), closed 0.4% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.8x volume expansion.",
-      "dma20": 746.09,
-      "dma50": 737.67,
-      "dma100": 766.54,
-      "dma200": 731.39,
-      "dma_aligned": false,
-      "car_1y": -4.7,
-      "rsi": 63.9,
-      "momentum_intelligence": {
-        "symbol": "CHOICEIN",
-        "close": 773.05,
-        "direction": "LONG",
-        "setup_name": "52-Week High Breakout",
-        "momentum_quality_score": 81.0,
-        "trade_setup_score": 69.0,
-        "momentum_grade": "A (STRONG)",
-        "trade_setup_grade": "C (WEAK)",
-        "trend_info": {
-          "trend_classification": "BULLISH TREND",
-          "trend_score": 12,
-          "dma_aligned": false,
-          "above_all_dmas": true,
-          "below_all_dmas": false,
-          "dma_compression": true,
-          "dma_spread_pct": 1.9
-        },
-        "momentum_info": {
-          "momentum_classification": "VERY STRONG",
-          "momentum_score": 10,
-          "rvol_label": "Strong (1.5-2.0)",
-          "rvol_score": 13,
-          "pv_relationship": "Price \u2191 + Volume \u2191 (Accumulation Proxy)"
-        },
-        "relative_strength_info": {
-          "rs_score": 26.4,
-          "rs_classification": "VERY WEAK",
-          "outperforming_nifty": false,
-          "rs_nifty_diff_pct": -19.7
-        },
-        "price_action_info": {
-          "pattern_name": "52-Week High Breakout",
-          "price_action_score": 15,
-          "proximity_status": "52W BREAKOUT",
-          "dist_52w_high_pct": 0.99,
-          "vwap_reclaim": false
-        },
-        "breakout_quality": {
-          "breakout_quality": "A BREAKOUT",
-          "breakout_score": 12,
-          "candle_strength": 0.67,
-          "atr_expansion": true
-        },
-        "extension_info": {
-          "extension_status": "EXTENDED",
-          "penalty": 12,
-          "recommendation": "CAUTION (REQUIRE TIGHT ENTRY)",
-          "dist_ema20_atr": 1.74,
-          "dist_vwap_pct": 0.0
-        },
-        "market_regime_info": {
-          "market_regime": "\ud83d\udfe2 BULLISH_TRENDING",
-          "regime_confidence": 75.0,
-          "market_alignment_score": 10,
-          "regime_action": "FAVOR LONG MOMENTUM SETUPS"
-        },
-        "entry_plan": {
-          "entry_zone_str": "\u20b9773.05 - \u20b9785.42",
-          "entry_min": 773.05,
-          "entry_max": 785.42,
-          "confirmation_condition": "15-minute candle closes above \u20b9780.78 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 757.59
-        },
-        "risk_plan": {
-          "entry_price": 773.05,
-          "stop_loss": 757.59,
-          "target1": 796.24,
-          "target2": 811.7,
-          "target3": 834.89,
-          "risk_per_share": 15.46,
-          "rrr_t1": 1.5,
-          "rrr_t2": 2.5,
-          "rrr_acceptable": true
-        },
-        "position_sizing": {
-          "trading_capital": 100000.0,
-          "risk_pct": 1.0,
-          "max_risk_amount": 1000.0,
-          "risk_per_share": 15.46,
-          "quantity": 64,
-          "capital_required": 49475.2,
-          "max_loss": 989.44
-        },
-        "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9799.33, CHASE TRADE - AVOID. Wait for pullback to \u20b9780.78 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9773.05 - \u20b9780.78 on 15m candle close above \u20b9780.78 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b9757.59, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 799.33,
-          "invalidation_level": 757.59
-        },
-        "event_risk_info": {
-          "event_risk_level": "LOW",
-          "event_penalty": 0,
-          "event_risk_reason": "Low Event Risk: Clean Corporate Calendar"
-        },
-        "guardrail_eval": {
-          "is_no_trade": false,
-          "no_trade_reasons": [],
-          "no_trade_summary": "PASSED ALL RISK GUARDRAILS"
-        },
-        "status": "CANDIDATE",
-        "ai_explanation": {
-          "why_selected": [
-            "DMA Alignment: BULLISH TREND",
-            "Volume Confirmation: RVOL Strong (1.5-2.0)",
-            "Relative Strength: VERY WEAK vs NIFTY 50",
-            "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
-            "Price-Volume Behavior: Price \u2191 + Volume \u2191 (Accumulation Proxy)",
-            "Acceptable Risk-Reward: 1.50 RRR to Target 1"
-          ],
-          "key_risks": [
-            "Near 52W Overhead Resistance (1.0% below 52W High)"
-          ]
-        }
-      }
-    },
-    {
-      "symbol": "KAJARIACER",
-      "close": 1250.8,
-      "turnover": 62.07,
-      "vol_expansion": 1.42,
-      "why": "Outperforming market (RSI: 65.2, 1Y CAR: +15.9%), closed 0.4% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.4x volume expansion.",
-      "dma20": 1201.39,
-      "dma50": 1186.4,
-      "dma100": 1194.66,
-      "dma200": 1121.84,
-      "dma_aligned": false,
-      "car_1y": 15.9,
-      "rsi": 65.2,
-      "momentum_intelligence": {
-        "symbol": "KAJARIACER",
-        "close": 1250.8,
-        "direction": "LONG",
-        "setup_name": "52-Week High Breakout",
-        "momentum_quality_score": 79.0,
-        "trade_setup_score": 67.0,
-        "momentum_grade": "B (MODERATE)",
-        "trade_setup_grade": "C (WEAK)",
-        "trend_info": {
-          "trend_classification": "BULLISH TREND",
-          "trend_score": 12,
-          "dma_aligned": false,
-          "above_all_dmas": true,
-          "below_all_dmas": false,
-          "dma_compression": false,
-          "dma_spread_pct": 6.36
-        },
-        "momentum_info": {
-          "momentum_classification": "STRONG",
-          "momentum_score": 8,
-          "rvol_label": "Improving (1.0-1.5)",
-          "rvol_score": 10,
-          "pv_relationship": "Price \u2191 + Volume \u2191 (Accumulation Proxy)"
-        },
-        "relative_strength_info": {
-          "rs_score": 51.1,
-          "rs_classification": "NEUTRAL",
-          "outperforming_nifty": true,
-          "rs_nifty_diff_pct": 0.9
-        },
-        "price_action_info": {
-          "pattern_name": "52-Week High Breakout",
-          "price_action_score": 15,
-          "proximity_status": "52W BREAKOUT",
-          "dist_52w_high_pct": 0.99,
-          "vwap_reclaim": false
-        },
-        "breakout_quality": {
-          "breakout_quality": "B BREAKOUT",
-          "breakout_score": 9,
-          "candle_strength": 0.67,
-          "atr_expansion": true
-        },
-        "extension_info": {
-          "extension_status": "EXTENDED",
-          "penalty": 12,
-          "recommendation": "CAUTION (REQUIRE TIGHT ENTRY)",
-          "dist_ema20_atr": 1.97,
-          "dist_vwap_pct": 0.0
-        },
-        "market_regime_info": {
-          "market_regime": "\ud83d\udfe2 BULLISH_TRENDING",
-          "regime_confidence": 75.0,
-          "market_alignment_score": 10,
-          "regime_action": "FAVOR LONG MOMENTUM SETUPS"
-        },
-        "entry_plan": {
-          "entry_zone_str": "\u20b91250.80 - \u20b91270.81",
-          "entry_min": 1250.8,
-          "entry_max": 1270.81,
-          "confirmation_condition": "15-minute candle closes above \u20b91263.31 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 1225.78
-        },
-        "risk_plan": {
-          "entry_price": 1250.8,
-          "stop_loss": 1225.78,
-          "target1": 1288.33,
-          "target2": 1313.35,
-          "target3": 1350.88,
-          "risk_per_share": 25.02,
-          "rrr_t1": 1.5,
-          "rrr_t2": 2.5,
-          "rrr_acceptable": true
-        },
-        "position_sizing": {
-          "trading_capital": 100000.0,
-          "risk_pct": 1.0,
-          "max_risk_amount": 1000.0,
-          "risk_per_share": 25.02,
-          "quantity": 39,
-          "capital_required": 48781.2,
-          "max_loss": 975.78
-        },
-        "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b91293.33, CHASE TRADE - AVOID. Wait for pullback to \u20b91263.31 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b91250.80 - \u20b91263.31 on 15m candle close above \u20b91263.31 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b91225.78, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 1293.33,
-          "invalidation_level": 1225.78
-        },
-        "event_risk_info": {
-          "event_risk_level": "LOW",
-          "event_penalty": 0,
-          "event_risk_reason": "Low Event Risk: Clean Corporate Calendar"
-        },
-        "guardrail_eval": {
-          "is_no_trade": false,
-          "no_trade_reasons": [],
-          "no_trade_summary": "PASSED ALL RISK GUARDRAILS"
-        },
-        "status": "CANDIDATE",
-        "ai_explanation": {
-          "why_selected": [
-            "DMA Alignment: BULLISH TREND",
-            "Volume Confirmation: RVOL Improving (1.0-1.5)",
-            "Relative Strength: NEUTRAL vs NIFTY 50",
             "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
             "Price-Volume Behavior: Price \u2191 + Volume \u2191 (Accumulation Proxy)",
             "Acceptable Risk-Reward: 1.50 RRR to Target 1"
@@ -393,20 +263,20 @@
     },
     {
       "symbol": "ZENSARTECH",
-      "close": 551.0,
-      "turnover": 48.54,
-      "vol_expansion": 1.25,
-      "why": "Outperforming market (RSI: 57.5, 1Y CAR: -23.0%), closed 0.4% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.2x volume expansion.",
-      "dma20": 541.89,
-      "dma50": 501.09,
-      "dma100": 493.4,
+      "close": 551.75,
+      "turnover": 51.03,
+      "vol_expansion": 1.31,
+      "why": "Outperforming market (RSI: 57.7, 1Y CAR: -22.9%), closed 0.6% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.3x volume expansion.",
+      "dma20": 541.93,
+      "dma50": 501.11,
+      "dma100": 493.41,
       "dma200": 501.36,
       "dma_aligned": false,
-      "car_1y": -23.0,
-      "rsi": 57.5,
+      "car_1y": -22.9,
+      "rsi": 57.7,
       "momentum_intelligence": {
         "symbol": "ZENSARTECH",
-        "close": 551.0,
+        "close": 551.75,
         "direction": "LONG",
         "setup_name": "52-Week High Breakout",
         "momentum_quality_score": 74.0,
@@ -420,7 +290,7 @@
           "above_all_dmas": true,
           "below_all_dmas": false,
           "dma_compression": false,
-          "dma_spread_pct": 7.36
+          "dma_spread_pct": 7.35
         },
         "momentum_info": {
           "momentum_classification": "STRONG",
@@ -430,10 +300,10 @@
           "pv_relationship": "Price \u2191 + Volume \u2191 (Accumulation Proxy)"
         },
         "relative_strength_info": {
-          "rs_score": 4.4,
+          "rs_score": 4.5,
           "rs_classification": "VERY WEAK",
           "outperforming_nifty": false,
-          "rs_nifty_diff_pct": -38.0
+          "rs_nifty_diff_pct": -37.9
         },
         "price_action_info": {
           "pattern_name": "52-Week High Breakout",
@@ -452,7 +322,7 @@
           "extension_status": "NORMAL",
           "penalty": 0,
           "recommendation": "ACTIONABLE ENTRY ZONE",
-          "dist_ema20_atr": 0.83,
+          "dist_ema20_atr": 0.89,
           "dist_vwap_pct": 0.0
         },
         "market_regime_info": {
@@ -462,19 +332,19 @@
           "regime_action": "FAVOR LONG MOMENTUM SETUPS"
         },
         "entry_plan": {
-          "entry_zone_str": "\u20b9551.00 - \u20b9559.82",
-          "entry_min": 551.0,
-          "entry_max": 559.82,
-          "confirmation_condition": "15-minute candle closes above \u20b9556.51 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 539.98
+          "entry_zone_str": "\u20b9551.75 - \u20b9560.58",
+          "entry_min": 551.75,
+          "entry_max": 560.58,
+          "confirmation_condition": "15-minute candle closes above \u20b9557.27 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 540.71
         },
         "risk_plan": {
-          "entry_price": 551.0,
-          "stop_loss": 539.98,
-          "target1": 567.53,
-          "target2": 578.55,
-          "target3": 595.08,
-          "risk_per_share": 11.02,
+          "entry_price": 551.75,
+          "stop_loss": 540.71,
+          "target1": 568.31,
+          "target2": 579.35,
+          "target3": 595.91,
+          "risk_per_share": 11.04,
           "rrr_t1": 1.5,
           "rrr_t2": 2.5,
           "rrr_acceptable": true
@@ -483,17 +353,17 @@
           "trading_capital": 100000.0,
           "risk_pct": 1.0,
           "max_risk_amount": 1000.0,
-          "risk_per_share": 11.02,
+          "risk_per_share": 11.04,
           "quantity": 90,
-          "capital_required": 49590.0,
-          "max_loss": 991.8
+          "capital_required": 49657.5,
+          "max_loss": 993.6
         },
         "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9569.73, CHASE TRADE - AVOID. Wait for pullback to \u20b9556.51 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9551.00 - \u20b9556.51 on 15m candle close above \u20b9556.51 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b9539.98, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 569.73,
-          "invalidation_level": 539.98
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9570.52, CHASE TRADE - AVOID. Wait for pullback to \u20b9557.27 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9551.75 - \u20b9557.27 on 15m candle close above \u20b9557.27 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b9540.71, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 570.52,
+          "invalidation_level": 540.71
         },
         "event_risk_info": {
           "event_risk_level": "LOW",
@@ -522,27 +392,27 @@
       }
     },
     {
-      "symbol": "SAILIFE",
-      "close": 1869.4,
-      "turnover": 100.45,
-      "vol_expansion": 1.11,
-      "why": "Outperforming market (RSI: 67.2, 1Y CAR: +112.4%), closed 0.1% above VWAP with bullish DMA alignment (20>50>100>200) and 1.1x volume expansion.",
-      "dma20": 1804.84,
-      "dma50": 1624.76,
-      "dma100": 1523.87,
-      "dma200": 1297.51,
+      "symbol": "INDHOTEL",
+      "close": 900.7,
+      "turnover": 349.13,
+      "vol_expansion": 1.04,
+      "why": "Outperforming market (RSI: 60.5, 1Y CAR: +23.7%), closed 0.2% above VWAP with bullish DMA alignment (20>50>100>200) and 1.0x volume expansion.",
+      "dma20": 891.43,
+      "dma50": 808.92,
+      "dma100": 768.78,
+      "dma200": 713.29,
       "dma_aligned": true,
-      "car_1y": 112.4,
-      "rsi": 67.2,
+      "car_1y": 23.7,
+      "rsi": 60.5,
       "momentum_intelligence": {
-        "symbol": "SAILIFE",
-        "close": 1869.4,
+        "symbol": "INDHOTEL",
+        "close": 900.7,
         "direction": "LONG",
         "setup_name": "52-Week High Breakout",
-        "momentum_quality_score": 87.0,
-        "trade_setup_score": 75.0,
+        "momentum_quality_score": 83.0,
+        "trade_setup_score": 83.0,
         "momentum_grade": "A (STRONG)",
-        "trade_setup_grade": "B (MODERATE)",
+        "trade_setup_grade": "A (STRONG)",
         "trend_info": {
           "trend_classification": "STRONG BULLISH TREND",
           "trend_score": 15,
@@ -550,7 +420,7 @@
           "above_all_dmas": true,
           "below_all_dmas": false,
           "dma_compression": false,
-          "dma_spread_pct": 27.14
+          "dma_spread_pct": 19.78
         },
         "momentum_info": {
           "momentum_classification": "STRONG",
@@ -560,10 +430,140 @@
           "pv_relationship": "Price \u2193 + Volume \u2193 (Normal Pullback)"
         },
         "relative_strength_info": {
-          "rs_score": 100.0,
-          "rs_classification": "VERY STRONG",
+          "rs_score": 60.4,
+          "rs_classification": "NEUTRAL",
           "outperforming_nifty": true,
-          "rs_nifty_diff_pct": 97.4
+          "rs_nifty_diff_pct": 8.7
+        },
+        "price_action_info": {
+          "pattern_name": "52-Week High Breakout",
+          "price_action_score": 15,
+          "proximity_status": "52W BREAKOUT",
+          "dist_52w_high_pct": 0.99,
+          "vwap_reclaim": false
+        },
+        "breakout_quality": {
+          "breakout_quality": "B BREAKOUT",
+          "breakout_score": 9,
+          "candle_strength": 0.67,
+          "atr_expansion": true
+        },
+        "extension_info": {
+          "extension_status": "NORMAL",
+          "penalty": 0,
+          "recommendation": "ACTIONABLE ENTRY ZONE",
+          "dist_ema20_atr": 0.51,
+          "dist_vwap_pct": 0.0
+        },
+        "market_regime_info": {
+          "market_regime": "\ud83d\udfe2 BULLISH_TRENDING",
+          "regime_confidence": 75.0,
+          "market_alignment_score": 10,
+          "regime_action": "FAVOR LONG MOMENTUM SETUPS"
+        },
+        "entry_plan": {
+          "entry_zone_str": "\u20b9900.70 - \u20b9915.11",
+          "entry_min": 900.7,
+          "entry_max": 915.11,
+          "confirmation_condition": "15-minute candle closes above \u20b9909.71 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 882.69
+        },
+        "risk_plan": {
+          "entry_price": 900.7,
+          "stop_loss": 882.69,
+          "target1": 927.72,
+          "target2": 945.72,
+          "target3": 972.74,
+          "risk_per_share": 18.01,
+          "rrr_t1": 1.5,
+          "rrr_t2": 2.5,
+          "rrr_acceptable": true
+        },
+        "position_sizing": {
+          "trading_capital": 100000.0,
+          "risk_pct": 1.0,
+          "max_risk_amount": 1000.0,
+          "risk_per_share": 18.01,
+          "quantity": 55,
+          "capital_required": 49538.5,
+          "max_loss": 990.55
+        },
+        "scenarios": {
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b9931.32, CHASE TRADE - AVOID. Wait for pullback to \u20b9909.71 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b9900.70 - \u20b9909.71 on 15m candle close above \u20b9909.71 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b9882.69, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 931.32,
+          "invalidation_level": 882.69
+        },
+        "event_risk_info": {
+          "event_risk_level": "LOW",
+          "event_penalty": 0,
+          "event_risk_reason": "Low Event Risk: Clean Corporate Calendar"
+        },
+        "guardrail_eval": {
+          "is_no_trade": false,
+          "no_trade_reasons": [],
+          "no_trade_summary": "PASSED ALL RISK GUARDRAILS"
+        },
+        "status": "WAIT",
+        "ai_explanation": {
+          "why_selected": [
+            "DMA Alignment: STRONG BULLISH TREND",
+            "Volume Confirmation: RVOL Improving (1.0-1.5)",
+            "Relative Strength: NEUTRAL vs NIFTY 50",
+            "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
+            "Price-Volume Behavior: Price \u2193 + Volume \u2193 (Normal Pullback)",
+            "Acceptable Risk-Reward: 1.50 RRR to Target 1"
+          ],
+          "key_risks": [
+            "Near 52W Overhead Resistance (1.0% below 52W High)"
+          ]
+        }
+      }
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "close": 21710.0,
+      "turnover": 73.95,
+      "vol_expansion": 1.02,
+      "why": "Outperforming market (RSI: 62.4, 1Y CAR: +30.6%), closed 0.6% above VWAP with sustaining above all key DMAs (20, 50, 100, 200) and 1.0x volume expansion.",
+      "dma20": 20887.9,
+      "dma50": 20705.64,
+      "dma100": 21113.15,
+      "dma200": 18167.04,
+      "dma_aligned": false,
+      "car_1y": 30.6,
+      "rsi": 62.4,
+      "momentum_intelligence": {
+        "symbol": "NEULANDLAB",
+        "close": 21710.0,
+        "direction": "LONG",
+        "setup_name": "52-Week High Breakout",
+        "momentum_quality_score": 80.0,
+        "trade_setup_score": 68.0,
+        "momentum_grade": "A (STRONG)",
+        "trade_setup_grade": "C (WEAK)",
+        "trend_info": {
+          "trend_classification": "BULLISH TREND",
+          "trend_score": 12,
+          "dma_aligned": false,
+          "above_all_dmas": true,
+          "below_all_dmas": false,
+          "dma_compression": false,
+          "dma_spread_pct": 12.53
+        },
+        "momentum_info": {
+          "momentum_classification": "STRONG",
+          "momentum_score": 8,
+          "rvol_label": "Improving (1.0-1.5)",
+          "rvol_score": 10,
+          "pv_relationship": "Price \u2193 + Volume \u2193 (Normal Pullback)"
+        },
+        "relative_strength_info": {
+          "rs_score": 68.7,
+          "rs_classification": "STRONG",
+          "outperforming_nifty": true,
+          "rs_nifty_diff_pct": 15.6
         },
         "price_action_info": {
           "pattern_name": "52-Week High Breakout",
@@ -582,7 +582,7 @@
           "extension_status": "EXTENDED",
           "penalty": 12,
           "recommendation": "CAUTION (REQUIRE TIGHT ENTRY)",
-          "dist_ema20_atr": 1.73,
+          "dist_ema20_atr": 1.89,
           "dist_vwap_pct": 0.0
         },
         "market_regime_info": {
@@ -592,19 +592,19 @@
           "regime_action": "FAVOR LONG MOMENTUM SETUPS"
         },
         "entry_plan": {
-          "entry_zone_str": "\u20b91869.40 - \u20b91899.31",
-          "entry_min": 1869.4,
-          "entry_max": 1899.31,
-          "confirmation_condition": "15-minute candle closes above \u20b91888.09 with RVOL > 1.5 and sustained VWAP support.",
-          "invalidation_level": 1832.01
+          "entry_zone_str": "\u20b921710.00 - \u20b922057.36",
+          "entry_min": 21710.0,
+          "entry_max": 22057.36,
+          "confirmation_condition": "15-minute candle closes above \u20b921927.10 with RVOL > 1.5 and sustained VWAP support.",
+          "invalidation_level": 21275.8
         },
         "risk_plan": {
-          "entry_price": 1869.4,
-          "stop_loss": 1832.01,
-          "target1": 1925.48,
-          "target2": 1962.88,
-          "target3": 2018.96,
-          "risk_per_share": 37.39,
+          "entry_price": 21710.0,
+          "stop_loss": 21275.8,
+          "target1": 22361.3,
+          "target2": 22795.5,
+          "target3": 23446.8,
+          "risk_per_share": 434.2,
           "rrr_t1": 1.5,
           "rrr_t2": 2.5,
           "rrr_acceptable": true
@@ -613,17 +613,17 @@
           "trading_capital": 100000.0,
           "risk_pct": 1.0,
           "max_risk_amount": 1000.0,
-          "risk_per_share": 37.39,
-          "quantity": 26,
-          "capital_required": 48604.4,
-          "max_loss": 972.14
+          "risk_per_share": 434.2,
+          "quantity": 2,
+          "capital_required": 43420.0,
+          "max_loss": 868.4
         },
         "scenarios": {
-          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b91932.96, CHASE TRADE - AVOID. Wait for pullback to \u20b91888.09 and 15m VWAP reclaim.",
-          "scenario_flat": "FLAT OPEN: Look for entry between \u20b91869.40 - \u20b91888.09 on 15m candle close above \u20b91888.09 with RVOL > 1.5.",
-          "scenario_gap_down": "GAP DOWN: If opens below \u20b91832.01, SETUP INVALIDATED. No Trade.",
-          "chase_avoid_level": 1932.96,
-          "invalidation_level": 1832.01
+          "scenario_gap_up": "GAP UP > 2%: If opens above \u20b922448.14, CHASE TRADE - AVOID. Wait for pullback to \u20b921927.10 and 15m VWAP reclaim.",
+          "scenario_flat": "FLAT OPEN: Look for entry between \u20b921710.00 - \u20b921927.10 on 15m candle close above \u20b921927.10 with RVOL > 1.5.",
+          "scenario_gap_down": "GAP DOWN: If opens below \u20b921275.80, SETUP INVALIDATED. No Trade.",
+          "chase_avoid_level": 22448.14,
+          "invalidation_level": 21275.8
         },
         "event_risk_info": {
           "event_risk_level": "LOW",
@@ -635,12 +635,12 @@
           "no_trade_reasons": [],
           "no_trade_summary": "PASSED ALL RISK GUARDRAILS"
         },
-        "status": "WAIT",
+        "status": "CANDIDATE",
         "ai_explanation": {
           "why_selected": [
-            "DMA Alignment: STRONG BULLISH TREND",
+            "DMA Alignment: BULLISH TREND",
             "Volume Confirmation: RVOL Improving (1.0-1.5)",
-            "Relative Strength: VERY STRONG vs NIFTY 50",
+            "Relative Strength: STRONG vs NIFTY 50",
             "Chart Pattern: 52-Week High Breakout (52W BREAKOUT)",
             "Price-Volume Behavior: Price \u2193 + Volume \u2193 (Normal Pullback)",
             "Acceptable Risk-Reward: 1.50 RRR to Target 1"
