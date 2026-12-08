@@ -1,5 +1,5 @@
 {
-  "timestamp": "08-Dec-2026 07:29 PM",
+  "timestamp": "09-Dec-2026 04:03 AM",
   "data_type": "LIVE_DATA",
   "relative_strength_vs_nifty": {
     "relative_strength_score": 1.7,
@@ -63,7 +63,7 @@
   },
   "trade_journal_ui_analytics": {
     "equity_curve": {
-      "timestamp": "08-Dec-2026 07:29 PM",
+      "timestamp": "09-Dec-2026 04:03 AM",
       "initial_capital": 100000.0,
       "current_balance": 126500.0,
       "total_net_pnl_inr": 26500.0,
@@ -140,7 +140,7 @@
     "journal_summary_formatted": "REALIZED P&L: +\u20b926,500 | WIN RATE: 75.0%"
   },
   "premarket_cues_analytics": {
-    "timestamp": "08-Dec-2026 08:30 AM",
+    "timestamp": "09-Dec-2026 08:30 AM",
     "gift_nifty_pts": 85.0,
     "nasdaq_fut_pct": 0.92,
     "dow_fut_pct": 0.45,
@@ -152,7 +152,7 @@
     "premarket_summary": "GIFT NIFTY: +85 PTS | GAP EXPECTATION: GAP UP (+40 TO +100 PTS) | BIAS: MODERATELY BULLISH OPENING"
   },
   "sector_rotation_analytics": {
-    "timestamp": "08-Dec-2026 01:59 PM",
+    "timestamp": "08-Dec-2026 10:33 PM",
     "top_sector": "Nifty IT",
     "lagging_sector": "Nifty Infra",
     "is_simulated": true,
@@ -179,30 +179,29 @@
       "breadth_status": "\ud83d\udfe1 SIDEWAYS MIXED BREADTH"
     },
     "gamma_exposure_analytics": {
-      "timestamp": "08-Dec-2026 07:29 PM",
-      "net_gex_crores": -39587.8,
-      "total_call_gex_crores": 188745.3,
-      "total_put_gex_crores": 228333.1,
-      "gex_regime": "\ud83d\udd34 NEGATIVE GAMMA (VOLATILITY SPIKE RISK)",
-      "zero_gamma_flip_level": null,
-      "max_gex_strike": 25900.0,
-      "max_gex_strike_side": "PUT",
-      "pinning_probability": "79% (heuristic: spot \u20b925,935 vs pin \u20b925,900, 0d to expiry, exp. move \u00b1\u20b9248)",
+      "timestamp": "09-Dec-2026 04:03 AM",
+      "net_gex_crores": 3766.9,
+      "total_call_gex_crores": 23224.9,
+      "total_put_gex_crores": 19458.0,
+      "gex_regime": "\ud83d\udfe2 POSITIVE GAMMA (VOLATILITY DAMPENED / STABLE) | FLIP \u20b926,525",
+      "zero_gamma_flip_level": 26525.0,
+      "max_gex_strike": 26300.0,
+      "max_gex_strike_side": "CALL",
+      "pinning_probability": "47% (heuristic: spot \u20b925,935 vs pin \u20b926,300, 6d to expiry, exp. move \u00b1\u20b9448)",
       "spot": 25935.35,
-      "expiry_date": "2026-12-08",
-      "days_to_expiry": 0,
-      "atm_iv": 25.84,
-      "expected_move_till_expiry": 248.0,
-      "total_call_oi": 4027200,
-      "total_put_oi": 3594407,
-      "pcr": 0.89,
+      "expiry_date": "2026-12-15",
+      "days_to_expiry": 6,
+      "atm_iv": 13.48,
+      "expected_move_till_expiry": 448.2,
+      "total_call_oi": 1372540,
+      "total_put_oi": 1231887,
+      "pcr": 0.9,
       "is_simulated": false,
       "simulated_components": [],
       "modeled_components": [
-        "pinning_probability (heuristic from live IV/GEX/DTE \u2014 not market-sourced)",
-        "per-strike gamma (Black-Scholes approximation \u2014 Groww greeks missing on some strikes)"
+        "pinning_probability (heuristic from live IV/GEX/DTE \u2014 not market-sourced)"
       ],
-      "data_source": "GROWW_LIVE (server-rendered NIFTY chain, nearest expiry 2026-12-08, lot 65)"
+      "data_source": "GROWW_LIVE (server-rendered NIFTY chain, nearest expiry 2026-12-15, lot 65)"
     },
     "sectors": [
       {
@@ -213,10 +212,10 @@
         "chg_1d": 1.2,
         "chg_1w": 2.5,
         "chg_1m": 5.2,
-        "rs_score": 1.15,
-        "status": "LEADER",
-        "badge_color": "success",
-        "fund_flow": "CAPITAL INFLOW \ud83d\udfe2",
+        "rs_score": 0.33,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -228,10 +227,10 @@
         "chg_1d": 1.2,
         "chg_1w": 2.5,
         "chg_1m": 5.2,
-        "rs_score": 1.15,
-        "status": "LEADER",
-        "badge_color": "success",
-        "fund_flow": "CAPITAL INFLOW \ud83d\udfe2",
+        "rs_score": 0.33,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -243,10 +242,10 @@
         "chg_1d": 0.8,
         "chg_1w": 2.1,
         "chg_1m": 4.5,
-        "rs_score": 0.75,
-        "status": "OUTPERFORMER",
-        "badge_color": "primary",
-        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
+        "rs_score": -0.07,
+        "status": "NEUTRAL",
+        "badge_color": "warning",
+        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
         "is_simulated": false,
         "data_source": "YFINANCE_LIVE"
       },
@@ -258,10 +257,10 @@
         "chg_1d": 0.4,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": 0.35,
-        "status": "OUTPERFORMER",
-        "badge_color": "primary",
-        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
+        "rs_score": -0.47,
+        "status": "NEUTRAL",
+        "badge_color": "warning",
+        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -273,10 +272,10 @@
         "chg_1d": 0.4,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": 0.35,
-        "status": "OUTPERFORMER",
-        "badge_color": "primary",
-        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
+        "rs_score": -0.47,
+        "status": "NEUTRAL",
+        "badge_color": "warning",
+        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -288,7 +287,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -303,7 +302,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -318,7 +317,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -333,7 +332,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -348,7 +347,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -363,7 +362,7 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.35,
+        "rs_score": -1.17,
         "status": "NEUTRAL",
         "badge_color": "warning",
         "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
@@ -373,7 +372,7 @@
     ]
   },
   "backtest_analytics_ui": {
-    "timestamp": "08-Dec-2026 07:29 PM",
+    "timestamp": "09-Dec-2026 04:03 AM",
     "strategy_name": "AI Options Quant Strategy",
     "period_days": 252,
     "initial_capital": 100000.0,
@@ -391,26 +390,26 @@
     "backtest_summary": "WIN RATE: 78.38% | PROFIT: +\u20b9142,850 (+142.85%) | PROFIT FACTOR: 3.18 | MAX DD: -4.18%"
   },
   "fii_dii_flow": {
-    "timestamp": "08-Dec-2026 07:29 PM",
-    "as_of_date": "07-Dec-2026",
-    "fii_cash_net_cr": 683.7,
-    "dii_cash_net_cr": 3344.6,
-    "total_net_cr": 4028.3,
+    "timestamp": "09-Dec-2026 04:03 AM",
+    "as_of_date": "08-Dec-2026",
+    "fii_cash_net_cr": -10230.4,
+    "dii_cash_net_cr": 14879.4,
+    "total_net_cr": 4649.0,
     "fii_futures_long_ratio": null,
     "fii_options_bias": "NET SHORT INDEX OPTIONS (-\u20b93,559 Cr premium)",
     "institutional_sentiment": "EXTREMELY BULLISH (INSTITUTIONAL ACCUMULATION)",
     "institutional_score": 92,
-    "formatted_summary": "FII: +\u20b9684 Cr | DII: +\u20b93,345 Cr | Net: +\u20b94,028 Cr (as of 07-Dec-2026)",
+    "formatted_summary": "FII: -\u20b910,230 Cr | DII: +\u20b914,879 Cr | Net: +\u20b94,649 Cr (as of 08-Dec-2026)",
     "is_simulated": false,
     "simulated_components": [],
     "unavailable_components": [
       "fii_futures_long_ratio (no source reachable \u2014 omitted, not fabricated)"
     ],
     "data_source": "ET_MARKETS (fii-dii-activity page) + ET_MARKETS (fii-fno page)",
-    "fii_cash_net_7d_cr": 419.7,
-    "dii_cash_net_7d_cr": 6373.9,
-    "fii_cash_net_30d_cr": 90948.2,
-    "dii_cash_net_30d_cr": -26608.4,
+    "fii_cash_net_7d_cr": -11099.2,
+    "dii_cash_net_7d_cr": 18985.3,
+    "fii_cash_net_30d_cr": 73505.6,
+    "dii_cash_net_30d_cr": -4556.5,
     "fii_index_futures_net_cr": 32.0,
     "fii_index_options_net_cr": -3559.0,
     "fno_as_of_date": "07-Dec-2026"
@@ -471,10 +470,10 @@
     "is_valid": true,
     "data_type": "LIVE_DATA",
     "is_stale": false,
-    "stale_minutes": 254.6,
+    "stale_minutes": 768.0,
     "anomalies": [],
     "clean_rows": 125,
-    "status_summary": "PASSED (LIVE_DATA | Freshness: 254.6m)"
+    "status_summary": "PASSED (LIVE_DATA | Freshness: 768.0m)"
   },
   "backtest_metrics": {
     "cagr_pct": 1.8,
@@ -1045,7 +1044,7 @@
       "target1_price": 12377.7,
       "target2_price": 12456.16,
       "status": "ACTIVE_POSITION",
-      "entry_time": "08-Dec-2026 07:29 PM",
+      "entry_time": "09-Dec-2026 04:03 AM",
       "exit_time": null,
       "unrealized_pnl": 0.0,
       "realized_pnl": 0.0
@@ -1061,7 +1060,7 @@
       "target1_price": 4925.0,
       "target2_price": 4997.0,
       "status": "ACTIVE_POSITION",
-      "entry_time": "08-Dec-2026 07:29 PM",
+      "entry_time": "09-Dec-2026 04:03 AM",
       "exit_time": null,
       "unrealized_pnl": 0.0,
       "realized_pnl": 0.0
@@ -1077,7 +1076,7 @@
       "target1_price": 1116.68,
       "target2_price": 1109.46,
       "status": "ACTIVE_POSITION",
-      "entry_time": "08-Dec-2026 07:29 PM",
+      "entry_time": "09-Dec-2026 04:03 AM",
       "exit_time": null,
       "unrealized_pnl": 0.0,
       "realized_pnl": 0.0
@@ -1093,7 +1092,7 @@
       "target1_price": 514.31,
       "target2_price": 510.99,
       "status": "ACTIVE_POSITION",
-      "entry_time": "08-Dec-2026 07:29 PM",
+      "entry_time": "09-Dec-2026 04:03 AM",
       "exit_time": null,
       "unrealized_pnl": 0.0,
       "realized_pnl": 0.0
@@ -1279,7 +1278,7 @@
     {
       "id": 37,
       "signal_id": "STK_SHORT_KOTAKBANK",
-      "timestamp": "08-Dec-2026 07:29 PM",
+      "timestamp": "09-Dec-2026 04:03 AM",
       "previous_status": "NEW_SIGNAL",
       "new_status": "ACTIVE_POSITION",
       "spot_price": 519.3,
@@ -1288,7 +1287,7 @@
     {
       "id": 36,
       "signal_id": "STK_SHORT_SBIN",
-      "timestamp": "08-Dec-2026 07:29 PM",
+      "timestamp": "09-Dec-2026 04:03 AM",
       "previous_status": "NEW_SIGNAL",
       "new_status": "ACTIVE_POSITION",
       "spot_price": 1127.5,
@@ -1297,7 +1296,7 @@
     {
       "id": 35,
       "signal_id": "STK_LONG_TITAN",
-      "timestamp": "08-Dec-2026 07:29 PM",
+      "timestamp": "09-Dec-2026 04:03 AM",
       "previous_status": "NEW_SIGNAL",
       "new_status": "ACTIVE_POSITION",
       "spot_price": 4817.0,
@@ -1306,7 +1305,7 @@
     {
       "id": 34,
       "signal_id": "STK_LONG_ULTRACEMCO",
-      "timestamp": "08-Dec-2026 07:29 PM",
+      "timestamp": "09-Dec-2026 04:03 AM",
       "previous_status": "NEW_SIGNAL",
       "new_status": "ACTIVE_POSITION",
       "spot_price": 12260.0,
@@ -1421,19 +1420,19 @@
     "volatility_percentile": 29.6,
     "confidence_score": 75.0,
     "expected_move": {
-      "dte_days": 2.0,
-      "em_1sigma_pts": 277.14,
-      "em_2sigma_pts": 554.28,
-      "em_pct": 1.07,
+      "dte_days": 1.0,
+      "em_1sigma_pts": 195.97,
+      "em_2sigma_pts": 391.94,
+      "em_pct": 0.76,
       "range_1sigma": [
-        25655.11,
-        26209.39
+        25736.28,
+        26128.22
       ],
       "range_2sigma": [
-        25377.97,
-        26486.53
+        25540.31,
+        26324.19
       ],
-      "summary_str": "\u00b1277.1 pts (\u20b925655 - \u20b926209)"
+      "summary_str": "\u00b1196.0 pts (\u20b925736 - \u20b926128)"
     },
     "no_trade_eval": {
       "is_no_trade": false,
@@ -1569,19 +1568,19 @@
     "volatility_percentile": 29.6,
     "confidence_score": 75.0,
     "expected_move": {
-      "dte_days": 2.0,
-      "em_1sigma_pts": 685.73,
-      "em_2sigma_pts": 1371.46,
-      "em_pct": 1.07,
+      "dte_days": 1.0,
+      "em_1sigma_pts": 484.88,
+      "em_2sigma_pts": 969.77,
+      "em_pct": 0.76,
       "range_1sigma": [
-        63478.27,
-        64849.73
+        63679.12,
+        64648.88
       ],
       "range_2sigma": [
-        62792.54,
-        65535.46
+        63194.23,
+        65133.77
       ],
-      "summary_str": "\u00b1685.7 pts (\u20b963478 - \u20b964850)"
+      "summary_str": "\u00b1484.9 pts (\u20b963679 - \u20b964649)"
     },
     "no_trade_eval": {
       "is_no_trade": false,
