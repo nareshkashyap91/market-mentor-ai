@@ -1146,23 +1146,23 @@ class LegendaryTraderEngine:
             return
 
         alerts_to_send = []
+        ts = now.strftime('%I:%M %p IST')
+        sep = "━━━━━━━━━━━━━━━━━━"
 
         # 1. Minervini VCP Breakouts
         for item in payload.get("minervini_vcp", []):
             if item.get("vcp_status") == "VCP_READY_BREAKOUT":
+                contractions = " → ".join([f"{c}%" for c in item.get("contractions", [])])
                 msg = (
-                    f"👑 **WALL STREET LEGENDARY ALERT: MARK MINERVINI VCP** 👑\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: Volatility Contraction Pattern (Trend Score: {item['trend_template_score']}/100)\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Pivot Buy Point**: `₹{item['pivot_buy_point']}`\n"
-                    f"🛡️ **Stop Loss (SL)**: `₹{item['stop_loss']}` (Risk: {item['risk_pct']}%)\n\n"
-                    f"🎯 **Target 1 (1:2 RRR)**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2 (1:3 RRR)**: `₹{item['target_2']}`\n\n"
-                    f"📊 **VCP Architecture**:\n"
-                    f"- Progressive Contractions: {(' -> '.join([str(c) + '%' for c in item.get('contractions', [])]))}\n"
-                    f"- Within {item['pct_from_52w_high']}% of 52-Week High. Dry volume base.\n\n"
-                    f"⚠️ *Risk Rule: Keep maximum risk under 2% per trade. Trail SL to pivot once Target 1 is hit.*"
+                    f"*{item['symbol']}* | Minervini VCP\n"
+                    f"{sep}\n"
+                    f"Setup: Breakout Ready (Score {item['trend_template_score']}/100)\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['pivot_buy_point']}`\n"
+                    f"SL:     `₹{item['stop_loss']}` (Risk {item['risk_pct']}%)\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: {contractions} | {item['pct_from_52w_high']}% from 52W High\n"
+                    f"_Rule: Trail SL to entry at Target 1._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1170,19 +1170,15 @@ class LegendaryTraderEngine:
         for item in payload.get("connors_rsi2", []):
             if item.get("rsi_2", 100) <= 10.0 and item.get("is_above_200_sma"):
                 msg = (
-                    f"🎯 **HIGH WIN-RATE SWING ALERT: LARRY CONNORS RSI(2)** 🎯\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: 2-Period RSI Extreme Dip in Secular Bull Trend\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Recommended Buy**: `₹{item['current_price']}`\n"
-                    f"🛡️ **Stop Loss (SL)**: `₹{item['stop_loss']}` (2x ATR)\n\n"
-                    f"🎯 **Exit Target (5-Day SMA)**: `₹{item['exit_target_sma5']}` (+{item['expected_bounce_pct']}%)\n"
-                    f"⏱️ **Holding Horizon**: {item['holding_period']}\n\n"
-                    f"📊 **Quant Edge**:\n"
-                    f"- 2-Day RSI is deeply oversold at `{item['rsi_2']}` (Extreme Panic Selling).\n"
-                    f"- Price is sustaining comfortably above 200 SMA (₹{item['sma_200']}).\n"
-                    f"- Historical Strategy Win-Rate: **{item['historical_win_rate']}**.\n\n"
-                    f"⚠️ *Rule: Exit automatically when price crosses above 5-Day SMA or after 4 trading sessions.*"
+                    f"*{item['symbol']}* | Connors RSI(2)\n"
+                    f"{sep}\n"
+                    f"Setup: Bull-Trend Dip (Win Rate {item['historical_win_rate']})\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['current_price']}`\n"
+                    f"SL:     `₹{item['stop_loss']}`\n"
+                    f"Target: `₹{item['exit_target_sma5']}` (+{item['expected_bounce_pct']}%)\n\n"
+                    f"Key: RSI(2) `{item['rsi_2']}` | 200 SMA ₹{item['sma_200']}\n"
+                    f"_Hold: {item['holding_period']}. Exit on 5-DMA cross._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1190,20 +1186,15 @@ class LegendaryTraderEngine:
         for item in payload.get("smc_liquidity_sweep", []):
             if "SWEEP" in item.get("smc_state", "") and item.get("conviction_score", 0) >= 75:
                 msg = (
-                    f"🌊 **INSTITUTIONAL SMC ALERT: FII LIQUIDITY SWEEP** 🌊\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: Retail Stop-Hunt Reversal + Demand Order Block\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Entry Trigger**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Stop Loss (SL)**: `₹{item['stop_loss']}` (Below Sweep Wick)\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2 (Buy-Side Liquidity)**: `₹{item['target_2']}`\n"
-                    f"⚖️ **Risk-to-Reward Ratio (RRR)**: **{item['rrr_ratio']}**\n\n"
-                    f"📊 **Smart Money Footprint**:\n"
-                    f"- Swept 20-Day Low of ₹{item['swing_low_20d']} and closed back above.\n"
-                    f"- Rejection Wick: {item['rejection_wick_pct']}% with {item['volume_expansion']}x volume absorption.\n"
-                    f"- Demand Order Block Zone: `{item['demand_order_block']}`.\n\n"
-                    f"⚠️ *Strict Risk: Zero tolerance if price closes below Order Block low.*"
+                    f"*{item['symbol']}* | SMC Liquidity Sweep\n"
+                    f"{sep}\n"
+                    f"Setup: Stop-Hunt Reversal (RRR {item['rrr_ratio']})\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}`\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: Swept ₹{item['swing_low_20d']} | {item['volume_expansion']}x Vol | Wick {item['rejection_wick_pct']}%\n"
+                    f"Zone: `{item['demand_order_block']}`"
                 )
                 alerts_to_send.append(msg)
 
@@ -1211,18 +1202,15 @@ class LegendaryTraderEngine:
         for item in payload.get("sector_rs_leaders", []):
             if item.get("rs_status") == "DII_ACCUMULATION_LEADER":
                 msg = (
-                    f"🏛️ **DII ACCUMULATION ALERT: SECTOR RS LEADER** 🏛️\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: Institutional Relative Strength Breakout vs Nifty 50\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Pivot Breakout Entry**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Stop Loss (SL)**: `₹{item['stop_loss']}` (20 EMA Support)\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2**: `₹{item['target_2']}` (Multi-Week Trend)\n\n"
-                    f"📊 **Institutional Momentum**:\n"
-                    f"- 3-Month Outperformance vs Nifty 50: **+{item['rs_score']}%** ({item['stock_3m_return_pct']}% vs {item['nifty_3m_return_pct']}%).\n"
-                    f"- Consolidating just {item['pct_from_20d_high']}% from 20-Day High with EMA 20 > 50.\n\n"
-                    f"⚠️ *Strategy: Ideal for positional swing holding over 2 to 6 weeks.*"
+                    f"*{item['symbol']}* | Sector RS Leader\n"
+                    f"{sep}\n"
+                    f"Setup: DII Accumulation Breakout\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}` (20 EMA)\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: RS vs Nifty +{item['rs_score']}% ({item['stock_3m_return_pct']}% vs {item['nifty_3m_return_pct']}%)\n"
+                    f"_Hold: Positional swing (2-6 weeks)._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1230,39 +1218,32 @@ class LegendaryTraderEngine:
         for item in payload.get("darvas_box", []):
             if item.get("darvas_status") == "DARVAS_BOX_BREAKOUT":
                 msg = (
-                    f"📦 **LEGENDARY BREAKOUT ALERT: NICOLAS DARVAS BOX** 📦\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: 52-Week High Tight Consolidation Box Breakout\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Breakout Entry**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Box Floor (SL)**: `₹{item['stop_loss']}`\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2**: `₹{item['target_2']}` (1:3.5 RRR)\n\n"
-                    f"📊 **Darvas Metrics**:\n"
-                    f"- Box Ceiling: ₹{item['box_ceiling']} | Box Floor: ₹{item['box_floor']} (Height: {item['box_height_pct']}%)\n"
-                    f"- Volume Expansion: {item['volume_expansion']}x 20-day SMA.\n"
-                    f"- Near 52-Week High ({item['pct_from_52w_high']}% away).\n\n"
-                    f"⚠️ *Discipline: If price falls back into the box floor, exit immediately.*"
+                    f"*{item['symbol']}* | Darvas Box\n"
+                    f"{sep}\n"
+                    f"Setup: 52W High Box Breakout ({item['rrr_ratio']} RRR)\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}` (Box Floor)\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Box: ₹{item['box_floor']} - ₹{item['box_ceiling']} ({item['box_height_pct']}%) | {item['volume_expansion']}x Vol\n"
+                    f"_Rule: Exit if price closes back inside box floor._"
                 )
                 alerts_to_send.append(msg)
 
         # 6. Toby Crabel NR7 Volatility Blast
         for item in payload.get("crabel_nr7", []):
             if item.get("nr7_status") in ["ID_NR7_SUPER_SQUEEZE", "NR7_VOLATILITY_EXPANSION_READY"]:
+                id_tag = " + Inside Day" if item.get("is_inside_day") else ""
                 msg = (
-                    f"🎯 **VOLATILITY BLAST ALERT: TOBY CRABEL NR7** 🎯\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: {item['nr7_status']} (Narrowest Range in 7 Sessions)\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Long Trigger (Above High)**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Stop Loss (Below Low)**: `₹{item['stop_loss']}`\n\n"
-                    f"🎯 **Target 1 (1:1.2 RRR)**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2 (1:2.5 RRR)**: `₹{item['target_2']}`\n\n"
-                    f"📊 **Volatility Compression**:\n"
-                    f"- Current Day Range: ₹{item['current_day_range']} vs 6-day lowest ₹{item['lowest_prior_range_6d']}.\n"
-                    f"- Inside Day: {'YES (Double Squeeze)' if item['is_inside_day'] else 'NO'}.\n"
-                    f"- High-probability massive expansion expected on breakout.\n\n"
-                    f"⚠️ *Rule: Day trade / BTST momentum setup. Trail stop-loss actively.*"
+                    f"*{item['symbol']}* | Crabel NR7{id_tag}\n"
+                    f"{sep}\n"
+                    f"Setup: Volatility Compression Blast\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}`\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Range: ₹{item['current_day_range']} vs 6D Low ₹{item['lowest_prior_range_6d']}\n"
+                    f"_Rule: Intraday / BTST momentum. Trail SL._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1270,18 +1251,15 @@ class LegendaryTraderEngine:
         for item in payload.get("weinstein_stage2", []):
             if item.get("weinstein_stage") == "STAGE_2_EXPLOSION_CONFIRMED":
                 msg = (
-                    f"📈 **STAGE 2 EXPLOSION ALERT: STAN WEINSTEIN** 📈\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: Stage 1 Accumulation Base Breakout into Stage 2 Uptrend\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Base Pivot Entry**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Stop Loss (150 SMA)**: `₹{item['stop_loss']}`\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🚀 **Target 2 (Multi-Month Runner)**: `₹{item['target_2']}` (1:5.0 RRR)\n\n"
-                    f"📊 **Stage Analysis**:\n"
-                    f"- 30-Week (150-Day) Moving Average: ₹{item['sma_150']} ({item['sma_150_slope']}).\n"
-                    f"- Volume Surge: {item['volume_expansion']}x 50-day average.\n\n"
-                    f"⚠️ *Patience: Stage 2 trends last 3 to 12 months. Trail along the 150 SMA.*"
+                    f"*{item['symbol']}* | Weinstein Stage 2\n"
+                    f"{sep}\n"
+                    f"Setup: Base Breakout (1:5.0 RRR)\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}` (150 SMA)\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: 150 SMA ₹{item['sma_150']} ({item['sma_150_slope']}) | {item['volume_expansion']}x Vol\n"
+                    f"_Rule: Positional hold. Trail along 150 SMA._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1289,18 +1267,15 @@ class LegendaryTraderEngine:
         for item in payload.get("bollinger_squeeze", []):
             if item.get("bollinger_status") == "BOLLINGER_SQUEEZE_BREAKOUT":
                 msg = (
-                    f"🗜️ **VOLATILITY SQUEEZE ALERT: JOHN BOLLINGER** 🗜️\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: Multi-Month Band Squeeze + Upper Band Expansion Breakout\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Breakout Entry**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Middle Band SL (20 SMA)**: `₹{item['stop_loss']}`\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2**: `₹{item['target_2']}` (1:3.5 RRR)\n\n"
-                    f"📊 **Bandwidth Squeeze**:\n"
-                    f"- Bandwidth: {item['bandwidth_pct']}% (120-Day Low: {item['bandwidth_120d_low']}%).\n"
-                    f"- Volume Expansion: {item['volume_expansion']}x 20-day SMA.\n\n"
-                    f"⚠️ *Discipline: Close trade if price closes below the 20-period middle SMA.*"
+                    f"*{item['symbol']}* | Bollinger Squeeze\n"
+                    f"{sep}\n"
+                    f"Setup: Upper Band Breakout (1:3.5 RRR)\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}` (20 SMA)\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: BW {item['bandwidth_pct']}% (120D Low {item['bandwidth_120d_low']}%) | {item['volume_expansion']}x Vol\n"
+                    f"_Rule: Exit on close below 20 SMA._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1308,19 +1283,15 @@ class LegendaryTraderEngine:
         for item in payload.get("velez_elephant_bar", []):
             if item.get("velez_status") == "ELEPHANT_BAR_INSTITUTIONAL_BUY":
                 msg = (
-                    f"🐘 **INSTITUTIONAL FOOTPRINT: OLIVER VELEZ ELEPHANT BAR** 🐘\n\n"
-                    f"📈 **Stock**: NSE:{item['symbol']}\n"
-                    f"⚡ **Setup**: 20 EMA Piercing Institutional Solid Elephant Bar\n"
-                    f"🕒 **Trigger Time**: {now.strftime('%I:%M %p IST')}\n\n"
-                    f"📥 **Entry Trigger (Bar High)**: `₹{item['entry_trigger']}`\n"
-                    f"🛡️ **Stop Loss (Bar Low)**: `₹{item['stop_loss']}`\n\n"
-                    f"🎯 **Target 1**: `₹{item['target_1']}`\n"
-                    f"🎯 **Target 2**: `₹{item['target_2']}` (1:2.5 RRR)\n\n"
-                    f"📊 **Bar Anatomy**:\n"
-                    f"- Solid Green Body: {item['candle_body_pct']}% of total range (Tiny Wicks).\n"
-                    f"- Size: {item['range_vs_20d_avg']}x larger than 20-day average bar.\n"
-                    f"- Interaction with 20 EMA: ₹{item['ema_20']} in Bull Regime.\n\n"
-                    f"⚠️ *Execution: Enter on follow-through above Elephant Bar high.*"
+                    f"*{item['symbol']}* | Velez Elephant Bar\n"
+                    f"{sep}\n"
+                    f"Setup: 20 EMA Ignition (1:2.5 RRR)\n"
+                    f"Time: {ts}\n\n"
+                    f"Entry:  `₹{item['entry_trigger']}`\n"
+                    f"SL:     `₹{item['stop_loss']}`\n"
+                    f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                    f"Key: Body {item['candle_body_pct']}% | Size {item['range_vs_20d_avg']}x | 20 EMA ₹{item['ema_20']}\n"
+                    f"_Rule: Enter on break above bar high._"
                 )
                 alerts_to_send.append(msg)
 
@@ -1330,17 +1301,15 @@ class LegendaryTraderEngine:
             if strangle_list:
                 nifty_s = strangle_list[0]
                 msg = (
-                    f"⚖️ **INSTITUTIONAL OPTIONS ALERT: DELTA-NEUTRAL STRANGLE** ⚖️\n\n"
-                    f"📊 **Index**: {nifty_s['underlying']} (Spot: ₹{nifty_s['spot_price']})\n"
-                    f"⚡ **Strategy**: 15-Delta Weekly Theta Decay Arbitrage\n"
-                    f"🕒 **Validated Session**: {now.strftime('%I:%M %p IST')} (Days to Expiry: {nifty_s['days_to_expiry']})\n\n"
-                    f"🔴 **SELL OTM Call**: `{nifty_s['call_strike']} CE` (Est. ₹{nifty_s['est_call_premium']})\n"
-                    f"🟢 **SELL OTM Put**: `{nifty_s['put_strike']} PE` (Est. ₹{nifty_s['est_put_premium']})\n"
-                    f"💰 **Total Premium Collected**: `₹{nifty_s['total_premium_collected']}` Points\n\n"
-                    f"🛡️ **Stop Loss (SL)**: `25%` on each individual leg (Call SL: ₹{nifty_s['call_sl_price']}, Put SL: ₹{nifty_s['put_sl_price']})\n"
-                    f"🎯 **Target Profit (55% Decay)**: `{nifty_s['profit_target_decay']}`\n"
-                    f"📈 **Historical Win-Rate**: **{nifty_s['historical_win_rate']}**\n\n"
-                    f"⚠️ *Discipline: Do NOT hold without individual leg SL. Gamma hedge is mandatory.*"
+                    f"*{nifty_s['underlying']}* | Delta-Neutral Strangle\n"
+                    f"{sep}\n"
+                    f"Spot: ₹{nifty_s['spot_price']} | DTE: {nifty_s['days_to_expiry']}\n"
+                    f"Time: {ts}\n\n"
+                    f"Sell CE: `{nifty_s['call_strike']} CE` (~₹{nifty_s['est_call_premium']})\n"
+                    f"Sell PE: `{nifty_s['put_strike']} PE` (~₹{nifty_s['est_put_premium']})\n"
+                    f"Premium: `₹{nifty_s['total_premium_collected']}` pts\n\n"
+                    f"SL: 25% per leg (CE ₹{nifty_s['call_sl_price']} | PE ₹{nifty_s['put_sl_price']})\n"
+                    f"Target: {nifty_s['profit_target_decay']} | WR: {nifty_s['historical_win_rate']}"
                 )
                 alerts_to_send.append(msg)
 
