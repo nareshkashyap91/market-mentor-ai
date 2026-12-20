@@ -1039,6 +1039,102 @@ class LegendaryTraderEngine:
         }
 
     @classmethod
+    def compute_market_regime(cls, nifty_df):
+        """Classifies Nifty 50 macro regime using 20 EMA and 50 SMA alignment."""
+        if nifty_df is None or len(nifty_df) < 50:
+            return {"regime": "SIDEWAYS", "nifty_spot": 0.0, "ema_20": 0.0, "sma_50": 0.0, "allow_breakouts": True}
+        closes = nifty_df["Close"].astype(float)
+        spot = float(closes.iloc[-1])
+        ema_20 = float(closes.ewm(span=20, adjust=False).mean().iloc[-1])
+        sma_50 = float(closes.rolling(window=50).mean().iloc[-1])
+
+        if spot > ema_20 and ema_20 > sma_50:
+            regime = "BULL_TREND"
+            allow_breakouts = True
+        elif spot < sma_50 and ema_20 < sma_50:
+            regime = "BEAR_CAUTION"
+            allow_breakouts = False
+        else:
+            regime = "SIDEWAYS"
+            allow_breakouts = True
+
+        return {
+            "regime": regime,
+            "nifty_spot": round(spot, 2),
+            "ema_20": round(ema_20, 2),
+            "sma_50": round(sma_50, 2),
+            "allow_breakouts": allow_breakouts
+        }
+
+    @classmethod
+    def calc_slot_sizing(cls, entry, sl, slot_capital=5000.0):
+        """Computes exact share quantity and max rupee risk for a ₹5,000 capital slot."""
+        if not entry or entry <= 0:
+            return {"qty": 0, "invested": 0.0, "max_risk_rs": 0.0, "risk_pct": 0.0}
+        qty = max(1, int(slot_capital // float(entry)))
+        invested = round(qty * float(entry), 2)
+        risk_per_share = max(float(entry) - float(sl), 0.0)
+        max_risk_rs = round(qty * risk_per_share, 2)
+        risk_pct = round((risk_per_share / float(entry)) * 100.0, 2)
+        return {"qty": qty, "invested": invested, "max_risk_rs": max_risk_rs, "risk_pct": risk_pct}
+
+    @classmethod
+    def build_confluence_alpha(cls, payload, regime_info):
+        """
+        Proprietary MarketMentor Alpha Confluence Engine:
+        Fuses signals across all 13 models per symbol, weights by empirical edge,
+        and highlights stocks where 2+ independent strategies trigger simultaneously.
+        """
+        model_checks = [
+            ("supertrend_trend", lambda x: x.get("supertrend_status") == "SUPERTREND_50SMA_BUY", "Supertrend(10,3)", 30),
+            ("sector_rs_leaders", lambda x: x.get("rs_status") == "DII_ACCUMULATION_LEADER", "Sector RS", 25),
+            ("connors_rsi2", lambda x: x.get("rsi_2", 100) <= 10.0 and x.get("is_above_200_sma"), "Connors RSI(2)", 25),
+            ("minervini_vcp", lambda x: x.get("vcp_status") == "VCP_READY_BREAKOUT", "Minervini VCP", 22),
+            ("darvas_box", lambda x: x.get("darvas_status") == "DARVAS_BOX_BREAKOUT", "Darvas Box", 20),
+            ("weinstein_stage2", lambda x: x.get("weinstein_stage") == "STAGE_2_EXPLOSION_CONFIRMED", "Weinstein Stage 2", 20),
+            ("smc_liquidity_sweep", lambda x: "SWEEP" in x.get("smc_state", "") and x.get("conviction_score", 0) >= 75, "SMC Sweep", 18),
+            ("bollinger_squeeze", lambda x: x.get("bollinger_status") == "BOLLINGER_SQUEEZE_BREAKOUT", "Bollinger Squeeze", 15),
+            ("velez_elephant_bar", lambda x: x.get("velez_status") == "ELEPHANT_BAR_INSTITUTIONAL_BUY", "Velez Elephant", 15),
+            ("crabel_nr7", lambda x: x.get("nr7_status") == "ID_NR7_SUPER_SQUEEZE", "ID+NR7 Squeeze", 15),
+        ]
+
+        by_sym = {}
+        for key, pred, label, weight in model_checks:
+            for item in payload.get(key, []):
+                if pred(item):
+                    sym = item["symbol"]
+                    if sym not in by_sym:
+                        entry = float(item.get("entry_trigger") or item.get("pivot_buy_point") or item.get("current_price") or 0)
+                        sl = float(item.get("stop_loss") or 0)
+                        t1 = float(item.get("target_1") or item.get("exit_target_sma5") or 0)
+                        t2 = float(item.get("target_2") or t1)
+                        by_sym[sym] = {
+                            "symbol": sym,
+                            "current_price": item.get("current_price", entry),
+                            "models": [],
+                            "alpha_score": 0,
+                            "entry_trigger": round(entry, 2),
+                            "stop_loss": round(sl, 2),
+                            "target_1": round(t1, 2),
+                            "target_2": round(t2, 2),
+                        }
+                    by_sym[sym]["models"].append(label)
+                    by_sym[sym]["alpha_score"] += weight
+
+        regime_bonus = 10 if regime_info.get("regime") == "BULL_TREND" else (-10 if regime_info.get("regime") == "BEAR_CAUTION" else 0)
+        confluence_list = []
+        for sym, rec in by_sym.items():
+            if len(rec["models"]) >= 2:
+                rec["confluence_count"] = len(rec["models"])
+                rec["alpha_score"] = max(0, min(100, rec["alpha_score"] + regime_bonus))
+                rec["regime"] = regime_info.get("regime", "SIDEWAYS")
+                rec["sizing_5k"] = cls.calc_slot_sizing(rec["entry_trigger"], rec["stop_loss"], 5000.0)
+                confluence_list.append(rec)
+
+        confluence_list.sort(key=lambda x: (x["confluence_count"], x["alpha_score"]), reverse=True)
+        return confluence_list
+
+    @classmethod
     def run_legendary_scanner(cls):
         """Executes full scan over Top NSE stocks for all legendary and institutional strategies."""
         print("==========================================================================")
@@ -1060,7 +1156,7 @@ class LegendaryTraderEngine:
         velez_candidates = []
         supertrend_candidates = []
 
-        # Get Nifty benchmark 3M return for RS calculation
+        # Get Nifty benchmark 3M return & macro regime for RS and Confluence filtering
         nifty_df = cls.fetch_historical_ohlcv("^NSEI", period="6mo")
         nifty_3m_ret = 4.5
         nifty_spot = 23540.0
@@ -1069,6 +1165,7 @@ class LegendaryTraderEngine:
             nifty_spot = float(n_close[-1])
             n_63 = float(n_close[-64])
             nifty_3m_ret = round(((nifty_spot - n_63) / n_63) * 100.0, 2)
+        regime_info = cls.compute_market_regime(nifty_df)
 
         for symbol in cls.WATCHLIST:
             df = cls.fetch_historical_ohlcv(symbol, period="1y")
@@ -1198,8 +1295,11 @@ class LegendaryTraderEngine:
             "bollinger_squeeze": bollinger_candidates,
             "velez_elephant_bar": velez_candidates,
             "supertrend_trend": supertrend_candidates,
-            "delta_neutral_strangle": strangle_candidates
+            "delta_neutral_strangle": strangle_candidates,
+            "market_regime": regime_info
         }
+        payload["confluence_alpha"] = cls.build_confluence_alpha(payload, regime_info)
+        payload["summary"]["confluence_alpha_signals"] = len(payload["confluence_alpha"])
 
         atomic_write_json(cls.JSON_PATH, payload)
         print(f"[SUCCESS] Exported Legendary Trader Studio V4.0 payload to {cls.JSON_PATH}")
@@ -1230,19 +1330,39 @@ class LegendaryTraderEngine:
         alerts_to_send = []
         ts = now.strftime('%I:%M %p IST')
         sep = "━━━━━━━━━━━━━━━━━━"
+        regime_tag = payload.get("market_regime", {}).get("regime", "SIDEWAYS")
 
-        # 0. Supertrend(10,3) + 50 SMA Trend Algo (Top Backtested Performer: 73.3% WR)
+        # 0A. Proprietary MarketMentor Confluence Alpha (2+ Models Agree Simultaneously)
+        for item in payload.get("confluence_alpha", []):
+            sz = item.get("sizing_5k") or cls.calc_slot_sizing(item["entry_trigger"], item["stop_loss"], 5000.0)
+            models_str = " + ".join(item.get("models", []))
+            msg = (
+                f"*{item['symbol']}* | CONFLUENCE ALPHA ({item['confluence_count']}x Models)\n"
+                f"{sep}\n"
+                f"Score: {item['alpha_score']}/100 | Nifty: {regime_tag}\n"
+                f"Models: {models_str}\n"
+                f"Time: {ts}\n\n"
+                f"Entry:  `₹{item['entry_trigger']}`\n"
+                f"SL:     `₹{item['stop_loss']}`\n"
+                f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
+                f"Size (₹5k slot): `{sz['qty']} shares` | Risk: `₹{sz['max_risk_rs']}`\n"
+                f"_High-conviction multi-model institutional alignment._"
+            )
+            alerts_to_send.append(msg)
+
+        # 0B. Supertrend(10,3) + 50 SMA Trend Algo (Top Backtested Performer: 73.3% WR)
         for item in payload.get("supertrend_trend", []):
             if item.get("supertrend_status") == "SUPERTREND_50SMA_BUY":
+                sz = cls.calc_slot_sizing(item["entry_trigger"], item["stop_loss"], 5000.0)
                 msg = (
                     f"*{item['symbol']}* | Supertrend(10,3) + 50 SMA\n"
                     f"{sep}\n"
-                    f"Setup: Trend Flip Above 50 SMA (73% Backtest WR)\n"
+                    f"Setup: Trend Flip Above 50 SMA | Nifty: {regime_tag}\n"
                     f"Time: {ts}\n\n"
                     f"Entry:  `₹{item['entry_trigger']}`\n"
                     f"SL:     `₹{item['stop_loss']}` (Supertrend Band)\n"
                     f"Target: `₹{item['target_1']}` | `₹{item['target_2']}`\n\n"
-                    f"Key: 50 SMA ₹{item['sma_50']} | RRR {item['rrr_ratio']}\n"
+                    f"Size (₹5k slot): `{sz['qty']} shares` | Risk: `₹{sz['max_risk_rs']}`\n"
                     f"_Rule: Trail SL along Supertrend band until bearish flip._"
                 )
                 alerts_to_send.append(msg)

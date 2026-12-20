@@ -136,3 +136,21 @@ def test_legendary_trader_math_calculations():
     assert "supertrend_band" in st_res
     assert "supertrend_status" in st_res
     assert st_res["supertrend_dir"] in ("BULLISH", "BEARISH")
+
+    # 15. Proprietary Market Regime, ₹5k Slot Sizing & Confluence Alpha check
+    regime_info = LegendaryTraderEngine.compute_market_regime(df)
+    assert regime_info["regime"] in ("BULL_TREND", "SIDEWAYS", "BEAR_CAUTION")
+
+    sizing = LegendaryTraderEngine.calc_slot_sizing(1000.0, 950.0, slot_capital=5000.0)
+    assert sizing["qty"] == 5
+    assert sizing["max_risk_rs"] == 250.0
+
+    mock_payload = {
+        "supertrend_trend": [{"symbol": "RELIANCE", "supertrend_status": "SUPERTREND_50SMA_BUY", "entry_trigger": 1300.0, "stop_loss": 1250.0, "target_1": 1400.0, "target_2": 1450.0}],
+        "sector_rs_leaders": [{"symbol": "RELIANCE", "rs_status": "DII_ACCUMULATION_LEADER", "entry_trigger": 1300.0, "stop_loss": 1250.0, "target_1": 1400.0, "target_2": 1450.0}],
+    }
+    conf = LegendaryTraderEngine.build_confluence_alpha(mock_payload, regime_info)
+    assert len(conf) == 1
+    assert conf[0]["symbol"] == "RELIANCE"
+    assert conf[0]["confluence_count"] == 2
+    assert conf[0]["sizing_5k"]["qty"] == 3
