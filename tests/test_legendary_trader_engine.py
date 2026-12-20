@@ -128,3 +128,11 @@ def test_legendary_trader_math_calculations():
     assert "candle_body_pct" in velez_res
     assert "ema_20" in velez_res
     assert "velez_status" in velez_res
+
+    # 14. Supertrend(10,3) + 50 SMA Trend Algo check
+    st_res = LegendaryTraderEngine.evaluate_supertrend_50sma("TEST_STOCK", df)
+    assert st_res is not None
+    assert "sma_50" in st_res
+    assert "supertrend_band" in st_res
+    assert "supertrend_status" in st_res
+    assert st_res["supertrend_dir"] in ("BULLISH", "BEARISH")
