@@ -1,5 +1,5 @@
 {
-  "timestamp": "22-Dec-2026 01:53 AM",
+  "timestamp": "22-Dec-2026 03:23 PM",
   "data_type": "LIVE_DATA",
   "relative_strength_vs_nifty": {
     "relative_strength_score": 1.7,
@@ -10,10 +10,10 @@
   "smc_liquidity_sweep_analysis": {
     "smc_status": "SMC UPPER LIQUIDITY SWEEP DETECTED (RETAIL BUY BAIT)",
     "smc_signal": "BEARISH REVERSAL",
-    "order_block_zone": "\u20b925604.51 - \u20b925578.95",
+    "order_block_zone": "\u20b925482.36 - \u20b925456.93",
     "is_valid_setup": false,
-    "upper_wick": 51.11,
-    "lower_wick": 51.11
+    "upper_wick": 50.86,
+    "lower_wick": 50.86
   },
   "daily_drawdown_circuit_breaker": {
     "circuit_breaker_status": "\ud83d\udfe2 CIRCUIT BREAKER NORMAL (TRADING ALLOWED)",
@@ -39,14 +39,14 @@
     "precision_score": 50,
     "is_trade_allowed": false,
     "dist_vwap_atr": 0.0,
-    "orb_high": 25604.50719140625,
-    "orb_low": 25502.29358984375
+    "orb_high": 25482.363,
+    "orb_low": 25380.637
   },
   "adaptive_risk_regime": {
     "adaptive_risk_pct": 0.5,
     "risk_mode": "CAPITAL PRESERVATION MODE (0.5% RISK PER TRADE)",
     "regime_confidence": 75.0,
-    "vix_val": 13.604999542236328,
+    "vix_val": 13.367500305175781,
     "reason": "High Volatility (VIX > 22) or Low Regime Confidence"
   },
   "portfolio_greeks_hedging": {
@@ -63,7 +63,7 @@
   },
   "trade_journal_ui_analytics": {
     "equity_curve": {
-      "timestamp": "22-Dec-2026 01:53 AM",
+      "timestamp": "22-Dec-2026 03:24 PM",
       "initial_capital": 100000.0,
       "current_balance": 126500.0,
       "total_net_pnl_inr": 26500.0,
@@ -152,7 +152,7 @@
     "premarket_summary": "GIFT NIFTY: +85 PTS | GAP EXPECTATION: GAP UP (+40 TO +100 PTS) | BIAS: MODERATELY BULLISH OPENING"
   },
   "sector_rotation_analytics": {
-    "timestamp": "21-Dec-2026 08:23 PM",
+    "timestamp": "22-Dec-2026 09:54 AM",
     "top_sector": "Nifty IT",
     "lagging_sector": "Nifty Infra",
     "is_simulated": true,
@@ -179,27 +179,28 @@
       "breadth_status": "\ud83d\udfe1 SIDEWAYS MIXED BREADTH"
     },
     "gamma_exposure_analytics": {
-      "timestamp": "22-Dec-2026 01:53 AM",
-      "net_gex_crores": 25966.6,
-      "total_call_gex_crores": 96182.4,
-      "total_put_gex_crores": 70215.7,
-      "gex_regime": "\ud83d\udfe2 POSITIVE GAMMA (VOLATILITY DAMPENED / STABLE) | FLIP \u20b925,725",
-      "zero_gamma_flip_level": 25725.0,
-      "max_gex_strike": 25600.0,
+      "timestamp": "22-Dec-2026 03:24 PM",
+      "net_gex_crores": 67425.6,
+      "total_call_gex_crores": 271018.8,
+      "total_put_gex_crores": 203593.2,
+      "gex_regime": "\ud83d\udfe2 POSITIVE GAMMA (VOLATILITY DAMPENED / STABLE) | FLIP \u20b925,425",
+      "zero_gamma_flip_level": 25425.0,
+      "max_gex_strike": 25450.0,
       "max_gex_strike_side": "CALL",
-      "pinning_probability": "67% (heuristic: spot \u20b925,563 vs pin \u20b925,600, 0d to expiry, exp. move \u00b1\u20b9135)",
-      "spot": 25562.55,
+      "pinning_probability": "80% (heuristic: spot \u20b925,430 vs pin \u20b925,450, 0d to expiry, exp. move \u00b1\u20b9143)",
+      "spot": 25430.4,
       "expiry_date": "2026-12-22",
       "days_to_expiry": 0,
-      "atm_iv": 14.29,
-      "expected_move_till_expiry": 135.2,
-      "total_call_oi": 3733699,
-      "total_put_oi": 2085703,
-      "pcr": 0.56,
+      "atm_iv": 15.15,
+      "expected_move_till_expiry": 142.6,
+      "total_call_oi": 4409961,
+      "total_put_oi": 3086138,
+      "pcr": 0.7,
       "is_simulated": false,
       "simulated_components": [],
       "modeled_components": [
-        "pinning_probability (heuristic from live IV/GEX/DTE \u2014 not market-sourced)"
+        "pinning_probability (heuristic from live IV/GEX/DTE \u2014 not market-sourced)",
+        "per-strike gamma (Black-Scholes approximation \u2014 Groww greeks missing on some strikes)"
       ],
       "data_source": "GROWW_LIVE (server-rendered NIFTY chain, nearest expiry 2026-12-22, lot 65)"
     },
@@ -212,7 +213,7 @@
         "chg_1d": 1.2,
         "chg_1w": 2.5,
         "chg_1m": 5.2,
-        "rs_score": 0.93,
+        "rs_score": 1.72,
         "status": "LEADER",
         "badge_color": "success",
         "fund_flow": "CAPITAL INFLOW \ud83d\udfe2",
@@ -227,7 +228,7 @@
         "chg_1d": 1.2,
         "chg_1w": 2.5,
         "chg_1m": 5.2,
-        "rs_score": 0.93,
+        "rs_score": 1.72,
         "status": "LEADER",
         "badge_color": "success",
         "fund_flow": "CAPITAL INFLOW \ud83d\udfe2",
@@ -238,11 +239,11 @@
         "key": "NIFTY_PVT_BANK",
         "name": "Nifty Pvt Bank",
         "icon": "fa-vault",
-        "close": 31364.65,
+        "close": 31267.85,
         "chg_1d": 0.8,
         "chg_1w": 2.1,
         "chg_1m": 4.5,
-        "rs_score": 0.53,
+        "rs_score": 1.32,
         "status": "OUTPERFORMER",
         "badge_color": "primary",
         "fund_flow": "MODERATE INFLOW \ud83d\ude80",
@@ -257,7 +258,7 @@
         "chg_1d": 0.4,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": 0.13,
+        "rs_score": 0.92,
         "status": "OUTPERFORMER",
         "badge_color": "primary",
         "fund_flow": "MODERATE INFLOW \ud83d\ude80",
@@ -272,7 +273,7 @@
         "chg_1d": 0.4,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": 0.13,
+        "rs_score": 0.92,
         "status": "OUTPERFORMER",
         "badge_color": "primary",
         "fund_flow": "MODERATE INFLOW \ud83d\ude80",
@@ -287,10 +288,10 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -302,10 +303,10 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -317,10 +318,10 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -332,10 +333,10 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -347,10 +348,10 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       },
@@ -362,17 +363,17 @@
         "chg_1d": -0.3,
         "chg_1w": 0.8,
         "chg_1m": 1.5,
-        "rs_score": -0.57,
-        "status": "NEUTRAL",
-        "badge_color": "warning",
-        "fund_flow": "NEUTRAL FLOW \ud83d\udfe1",
+        "rs_score": 0.22,
+        "status": "OUTPERFORMER",
+        "badge_color": "primary",
+        "fund_flow": "MODERATE INFLOW \ud83d\ude80",
         "is_simulated": true,
         "data_source": "YFINANCE_TICKER_FALLBACK (fabricated values \u2014 do not trade on this sector)"
       }
     ]
   },
   "backtest_analytics_ui": {
-    "timestamp": "22-Dec-2026 01:53 AM",
+    "timestamp": "22-Dec-2026 03:24 PM",
     "strategy_name": "AI Options Quant Strategy",
     "period_days": 252,
     "initial_capital": 100000.0,
@@ -390,35 +391,35 @@
     "backtest_summary": "WIN RATE: 78.38% | PROFIT: +\u20b9142,850 (+142.85%) | PROFIT FACTOR: 3.18 | MAX DD: -4.18%"
   },
   "fii_dii_flow": {
-    "timestamp": "22-Dec-2026 01:53 AM",
-    "as_of_date": "18-Dec-2026",
-    "fii_cash_net_cr": 4126.2,
-    "dii_cash_net_cr": -150.8,
-    "total_net_cr": 3975.4,
+    "timestamp": "22-Dec-2026 03:23 PM",
+    "as_of_date": "21-Dec-2026",
+    "fii_cash_net_cr": -9429.7,
+    "dii_cash_net_cr": 7654.7,
+    "total_net_cr": -1775.0,
     "fii_futures_long_ratio": null,
     "fii_options_bias": "NET SHORT INDEX OPTIONS (-\u20b92,620 Cr premium)",
-    "institutional_sentiment": "EXTREMELY BULLISH (INSTITUTIONAL ACCUMULATION)",
-    "institutional_score": 92,
-    "formatted_summary": "FII: +\u20b94,126 Cr | DII: -\u20b9151 Cr | Net: +\u20b93,975 Cr (as of 18-Dec-2026)",
+    "institutional_sentiment": "BEARISH",
+    "institutional_score": 35,
+    "formatted_summary": "FII: -\u20b99,430 Cr | DII: +\u20b97,655 Cr | Net: -\u20b91,775 Cr (as of 21-Dec-2026)",
     "is_simulated": false,
     "simulated_components": [],
     "unavailable_components": [
       "fii_futures_long_ratio (no source reachable \u2014 omitted, not fabricated)"
     ],
     "data_source": "ET_MARKETS (fii-dii-activity page) + ET_MARKETS (fii-fno page)",
-    "fii_cash_net_7d_cr": 8651.5,
-    "dii_cash_net_7d_cr": -1702.7,
-    "fii_cash_net_30d_cr": 33075.2,
-    "dii_cash_net_30d_cr": 28833.3,
+    "fii_cash_net_7d_cr": -1846.5,
+    "dii_cash_net_7d_cr": 8428.0,
+    "fii_cash_net_30d_cr": 23645.6,
+    "dii_cash_net_30d_cr": 36487.9,
     "fii_index_futures_net_cr": -923.0,
     "fii_index_options_net_cr": -2620.0,
     "fno_as_of_date": "21-Dec-2026"
   },
   "nifty_volume_profile": {
-    "poc": 25471.81,
-    "vah": 26049.4,
-    "val": 26018.18,
-    "value_area_width_pct": 0.12,
+    "poc": 25264.59,
+    "vah": 25880.4,
+    "val": 25847.11,
+    "value_area_width_pct": 0.13,
     "profile_status": "HIGH VOLUME ACCUMULATION ZONE (POC)"
   },
   "nifty_max_pain_skew": {
@@ -457,9 +458,9 @@
     "live_execution_status": "OFF (PAPER TRADING / SIMULATOR ACTIVE)"
   },
   "ai_research_synthesis": {
-    "executive_thesis": "Market environment is currently operating in \ud83d\udfe1 SIDEWAYS_RANGEBOUND with ADX at 41.2 and 75% regime confidence. The 1-Sigma Expected Move for upcoming expiry is \u00b1350 pts. Optimal quantitative execution favors 'NIFTY Bull Put Credit Spread (Theta Harvest)' with a historical backtested win probability of 82%. Capital risk guardrails and NO TRADE filters remain active.",
+    "executive_thesis": "Market environment is currently operating in \ud83d\udfe1 SIDEWAYS_RANGEBOUND with ADX at 35.1 and 75% regime confidence. The 1-Sigma Expected Move for upcoming expiry is \u00b1350 pts. Optimal quantitative execution favors 'NIFTY Bull Put Credit Spread (Theta Harvest)' with a historical backtested win probability of 82%. Capital risk guardrails and NO TRADE filters remain active.",
     "key_insights": [
-      "Regime Alignment: \ud83d\udfe1 SIDEWAYS_RANGEBOUND (ADX: 41.2)",
+      "Regime Alignment: \ud83d\udfe1 SIDEWAYS_RANGEBOUND (ADX: 35.1)",
       "Expected Expiry Range: \u00b1350 pts",
       "Top Quantitative Pick: NIFTY Bull Put Credit Spread (Theta Harvest) (Hist Win: 82%)",
       "Capital Protection Status: Active Guardrails"
@@ -470,17 +471,17 @@
     "is_valid": true,
     "data_type": "LIVE_DATA",
     "is_stale": false,
-    "stale_minutes": 638.0,
+    "stale_minutes": 9.0,
     "anomalies": [],
     "clean_rows": 125,
-    "status_summary": "PASSED (LIVE_DATA | Freshness: 638.0m)"
+    "status_summary": "PASSED (LIVE_DATA | Freshness: 9.0m)"
   },
   "backtest_metrics": {
-    "cagr_pct": -2.5,
-    "sharpe_ratio": -5.29,
-    "max_drawdown_pct": -1.6,
-    "profit_factor": 0.76,
-    "win_rate_pct": 47.6,
+    "cagr_pct": -2.4,
+    "sharpe_ratio": -5.28,
+    "max_drawdown_pct": -1.7,
+    "profit_factor": 0.77,
+    "win_rate_pct": 46.8,
     "total_backtest_trades": 124,
     "strategy_name": "AI Multi-Regime Options Quant Strategy",
     "walk_forward_status": "PASSED (Robust In-Sample & Out-of-Sample Alignment)"
@@ -489,10 +490,10 @@
     "id": 1,
     "initial_capital": 100000.0,
     "current_balance": 100000.0,
-    "allocated_margin": 529500.0,
+    "allocated_margin": 532500.0,
     "realized_pnl": 0.0,
     "unrealized_pnl": 0.0,
-    "total_trades": 353,
+    "total_trades": 355,
     "net_portfolio_value": 100000.0,
     "formatted_balance": "\u20b9100,000.00"
   },
@@ -679,7 +680,7 @@
       "grade": "A+"
     }
   ],
-  "active_positions_count": 34,
+  "active_positions_count": 36,
   "active_positions": [
     {
       "id": "STK_LONG_INFY",
@@ -767,7 +768,7 @@
       "strategy_name": "Intraday Long",
       "action": "BUY",
       "entry_price": 1263.2,
-      "current_price": 1257.0,
+      "current_price": 1399.8,
       "sl_price": 1253.09,
       "target1_price": 1275.33,
       "target2_price": 1283.41,
@@ -783,7 +784,7 @@
       "strategy_name": "Intraday Short",
       "action": "SELL",
       "entry_price": 1282.6,
-      "current_price": 1231.0,
+      "current_price": 1167.7,
       "sl_price": 1292.86,
       "target1_price": 1270.29,
       "target2_price": 1262.08,
@@ -799,7 +800,7 @@
       "strategy_name": "Intraday Short",
       "action": "SELL",
       "entry_price": 1322.7,
-      "current_price": 1305.4,
+      "current_price": 1302.4,
       "sl_price": 1333.5,
       "target1_price": 1309.74,
       "target2_price": 1301.1,
@@ -863,7 +864,7 @@
       "strategy_name": "Intraday Short",
       "action": "SELL",
       "entry_price": 185.04,
-      "current_price": 160.6,
+      "current_price": 185.24,
       "sl_price": 187.53,
       "target1_price": 182.05,
       "target2_price": 180.06,
@@ -906,17 +907,49 @@
       "realized_pnl": 0.0
     },
     {
+      "id": "STK_LONG_ULTRACEMCO",
+      "symbol": "ULTRACEMCO",
+      "strategy_name": "Intraday Long",
+      "action": "BUY",
+      "entry_price": 11819.0,
+      "current_price": 11824.0,
+      "sl_price": 11724.45,
+      "target1_price": 11932.46,
+      "target2_price": 12008.1,
+      "status": "ACTIVE_POSITION",
+      "entry_time": "22-Dec-2026 03:23 PM",
+      "exit_time": null,
+      "unrealized_pnl": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
       "id": "STK_LONG_TITAN",
       "symbol": "TITAN",
       "strategy_name": "Intraday Long",
       "action": "BUY",
-      "entry_price": 4753.0,
-      "current_price": 4753.0,
-      "sl_price": 4670.8,
-      "target1_price": 4851.64,
-      "target2_price": 4917.4,
+      "entry_price": 4796.3,
+      "current_price": 4798.4,
+      "sl_price": 4757.93,
+      "target1_price": 4842.34,
+      "target2_price": 4873.04,
       "status": "ACTIVE_POSITION",
-      "entry_time": "22-Dec-2026 01:53 AM",
+      "entry_time": "22-Dec-2026 03:23 PM",
+      "exit_time": null,
+      "unrealized_pnl": 0.0,
+      "realized_pnl": 0.0
+    },
+    {
+      "id": "STK_SHORT_ADANIENT",
+      "symbol": "ADANIENT",
+      "strategy_name": "Intraday Short",
+      "action": "SELL",
+      "entry_price": 2264.0,
+      "current_price": 2263.8,
+      "sl_price": 2282.11,
+      "target1_price": 2242.27,
+      "target2_price": 2227.78,
+      "status": "ACTIVE_POSITION",
+      "entry_time": "22-Dec-2026 03:23 PM",
       "exit_time": null,
       "unrealized_pnl": 0.0,
       "realized_pnl": 0.0
@@ -1135,7 +1168,7 @@
       "strategy_name": "Intraday Short",
       "action": "SELL",
       "entry_price": 11235.0,
-      "current_price": 11754.0,
+      "current_price": 11201.0,
       "sl_price": 11324.88,
       "target1_price": 11127.14,
       "target2_price": 11055.24,
@@ -1151,7 +1184,7 @@
       "strategy_name": "Intraday Long",
       "action": "BUY",
       "entry_price": 267.7,
-      "current_price": 270.3,
+      "current_price": 268.5,
       "sl_price": 265.56,
       "target1_price": 270.27,
       "target2_price": 271.98,
@@ -1167,7 +1200,7 @@
       "strategy_name": "Intraday Long",
       "action": "BUY",
       "entry_price": 1854.0,
-      "current_price": 2011.0,
+      "current_price": 1893.3,
       "sl_price": 1839.17,
       "target1_price": 1871.8,
       "target2_price": 1883.66,
@@ -1183,7 +1216,7 @@
       "strategy_name": "Intraday Short",
       "action": "SELL",
       "entry_price": 2271.3,
-      "current_price": 2505.0,
+      "current_price": 2105.0,
       "sl_price": 2289.47,
       "target1_price": 2249.5,
       "target2_price": 2234.96,
@@ -1228,13 +1261,31 @@
   ],
   "signal_audit_log": [
     {
-      "id": 34,
-      "signal_id": "STK_LONG_TITAN",
-      "timestamp": "22-Dec-2026 01:53 AM",
+      "id": 36,
+      "signal_id": "STK_SHORT_ADANIENT",
+      "timestamp": "22-Dec-2026 03:23 PM",
       "previous_status": "NEW_SIGNAL",
       "new_status": "ACTIVE_POSITION",
-      "spot_price": 4753.0,
-      "notes": "Position initialized at \u20b94753.00"
+      "spot_price": 2264.0,
+      "notes": "Position initialized at \u20b92264.00"
+    },
+    {
+      "id": 35,
+      "signal_id": "STK_LONG_TITAN",
+      "timestamp": "22-Dec-2026 03:23 PM",
+      "previous_status": "NEW_SIGNAL",
+      "new_status": "ACTIVE_POSITION",
+      "spot_price": 4796.3,
+      "notes": "Position initialized at \u20b94796.30"
+    },
+    {
+      "id": 34,
+      "signal_id": "STK_LONG_ULTRACEMCO",
+      "timestamp": "22-Dec-2026 03:23 PM",
+      "previous_status": "NEW_SIGNAL",
+      "new_status": "ACTIVE_POSITION",
+      "spot_price": 11819.0,
+      "notes": "Position initialized at \u20b911819.00"
     },
     {
       "id": 33,
@@ -1343,48 +1394,30 @@
       "new_status": "ACTIVE_POSITION",
       "spot_price": 11235.0,
       "notes": "Position initialized at \u20b911235.00"
-    },
-    {
-      "id": 21,
-      "signal_id": "STK_LONG_POWERGRID",
-      "timestamp": "07-Sep-2026 12:33 PM",
-      "previous_status": "NEW_SIGNAL",
-      "new_status": "ACTIVE_POSITION",
-      "spot_price": 267.7,
-      "notes": "Position initialized at \u20b9267.70"
-    },
-    {
-      "id": 20,
-      "signal_id": "STK_SHORT_BHARTIARTL",
-      "timestamp": "05-Sep-2026 04:41 PM",
-      "previous_status": "NEW_SIGNAL",
-      "new_status": "ACTIVE_POSITION",
-      "spot_price": 1840.0,
-      "notes": "Position initialized at \u20b91840.00"
     }
   ],
   "nifty": {
-    "spot": 25553.4,
-    "vwap": 25553.4,
+    "spot": 25431.5,
+    "vwap": 25431.5,
     "regime": "\ud83d\udfe1 SIDEWAYS_RANGEBOUND",
-    "adx": 41.2,
+    "adx": 35.1,
     "trend_intensity": "STRONG TREND",
-    "volatility_percentile": 24.0,
+    "volatility_percentile": 22.5,
     "confidence_score": 75.0,
     "expected_move": {
       "dte_days": 2.0,
-      "em_1sigma_pts": 257.35,
-      "em_2sigma_pts": 514.69,
-      "em_pct": 1.01,
+      "em_1sigma_pts": 251.65,
+      "em_2sigma_pts": 503.29,
+      "em_pct": 0.99,
       "range_1sigma": [
-        25296.06,
-        25810.75
+        25179.85,
+        25683.15
       ],
       "range_2sigma": [
-        25038.71,
-        26068.09
+        24928.21,
+        25934.79
       ],
-      "summary_str": "\u00b1257.3 pts (\u20b925296 - \u20b925811)"
+      "summary_str": "\u00b1251.6 pts (\u20b925180 - \u20b925683)"
     },
     "no_trade_eval": {
       "is_no_trade": false,
@@ -1392,32 +1425,32 @@
       "reasons": [],
       "summary": "Market Conditions Optimal for Execution"
     },
-    "pattern": "\ud83d\udfe2 Double Bottom (W Pattern Breakout)",
+    "pattern": "\ud83d\udcca Consolidating / Price Action Normal",
     "pcr": 1.05,
     "strategies": [
       {
         "name": "NIFTY Bull Put Credit Spread (Theta Harvest)",
         "type": "THETA CREDIT SPREAD",
         "legs": [
-          "SELL NIFTY 25450 PE",
-          "BUY NIFTY 25350 PE (Hedge)"
+          "SELL NIFTY 25350 PE",
+          "BUY NIFTY 25250 PE (Hedge)"
         ],
-        "entry_spot": 25553.4,
-        "sl_spot": "Spot Close < \u20b925450",
+        "entry_spot": 25431.5,
+        "sl_spot": "Spot Close < \u20b925350",
         "target1_spot": "Full Premium Decay at Expiry",
         "max_profit": "Net Credit Received",
         "max_loss": "Defined Difference (\u20b9100 - Credit)",
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST",
         "win_prob": "82%",
-        "rationale": "Rangebound market (PCR: 1.05). Collects time decay as long as NIFTY stays above \u20b925450.",
+        "rationale": "Rangebound market (PCR: 1.05). Collects time decay as long as NIFTY stays above \u20b925350.",
         "win_score": 82.0,
         "greeks": {
-          "net_delta": 0.077,
+          "net_delta": 0.079,
           "net_gamma": -6e-05,
-          "net_theta": 0.68,
-          "net_vega": -1.07,
-          "implied_volatility_pct": 13.6
+          "net_theta": 0.58,
+          "net_vega": -1.0,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "NIFTY",
@@ -1436,12 +1469,12 @@
         "name": "NIFTY Iron Butterfly (Hedged Short Straddle)",
         "type": "HEDGED STRADDLE",
         "legs": [
-          "SELL NIFTY 25550 CE",
-          "SELL NIFTY 25550 PE",
-          "BUY NIFTY 25700 CE (Hedge)",
-          "BUY NIFTY 25400 PE (Hedge)"
+          "SELL NIFTY 25450 CE",
+          "SELL NIFTY 25450 PE",
+          "BUY NIFTY 25600 CE (Hedge)",
+          "BUY NIFTY 25300 PE (Hedge)"
         ],
-        "entry_spot": 25553.4,
+        "entry_spot": 25431.5,
         "sl_spot": "Upper/Lower Wing Touch",
         "target1_spot": "Max Decay at Center ATM Strike",
         "max_profit": "Max Net Premium Collected",
@@ -1449,14 +1482,14 @@
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST",
         "win_prob": "78%",
-        "rationale": "Sideways consolidation regime with low VIX (13.6). Harvests dual Theta decay on both Call and Put legs.",
+        "rationale": "Sideways consolidation regime with low VIX (13.4). Harvests dual Theta decay on both Call and Put legs.",
         "win_score": 78.0,
         "greeks": {
-          "net_delta": -0.002,
-          "net_gamma": -8e-05,
-          "net_theta": 1.28,
-          "net_vega": -1.32,
-          "implied_volatility_pct": 13.6
+          "net_delta": -0.001,
+          "net_gamma": -9e-05,
+          "net_theta": 1.31,
+          "net_vega": -1.39,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "NIFTY",
@@ -1475,26 +1508,26 @@
         "name": "NIFTY Bull Call Spread",
         "type": "HEDGED DEBIT SPREAD",
         "legs": [
-          "BUY NIFTY 25600 CE",
-          "SELL NIFTY 25750 CE (Hedge)"
+          "BUY NIFTY 25450 CE",
+          "SELL NIFTY 25600 CE (Hedge)"
         ],
-        "entry_spot": 25553.4,
-        "sl_spot": "Spot Close < VWAP (\u20b925553.40)",
+        "entry_spot": 25431.5,
+        "sl_spot": "Spot Close < VWAP (\u20b925431.50)",
         "target1_spot": "70-80% of Max Spread Width (\u20b9112 Pts Gain)",
         "max_profit": "Fixed Spread Width (\u20b9150 Points)",
         "max_loss": "Fixed Net Premium Paid",
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST (Exit all long option legs)",
-        "invalidation_level": 25502.29,
+        "invalidation_level": 25380.64,
         "win_prob": "76%",
-        "rationale": "\ud83d\udfe2 Double Bottom (W Pattern Breakout) Breakout + Sideways Regime (Hedged against Theta Decay, PCR: 1.05)",
+        "rationale": "\ud83d\udcca Consolidating / Price Action Normal Breakout + Sideways Regime (Hedged against Theta Decay, PCR: 1.05)",
         "win_score": 76.0,
         "greeks": {
-          "net_delta": 0.122,
-          "net_gamma": 5e-05,
-          "net_theta": -1.27,
-          "net_vega": 0.75,
-          "implied_volatility_pct": 13.6
+          "net_delta": 0.125,
+          "net_gamma": 4e-05,
+          "net_theta": -1.06,
+          "net_vega": 0.53,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "NIFTY",
@@ -1512,27 +1545,27 @@
     ]
   },
   "banknifty": {
-    "spot": 62923.5,
-    "vwap": 62923.5,
+    "spot": 62751.4,
+    "vwap": 62751.4,
     "regime": "\ud83d\udfe1 SIDEWAYS_RANGEBOUND",
-    "adx": 62.1,
+    "adx": 44.2,
     "trend_intensity": "STRONG TREND",
-    "volatility_percentile": 24.0,
+    "volatility_percentile": 22.5,
     "confidence_score": 75.0,
     "expected_move": {
       "dte_days": 2.0,
-      "em_1sigma_pts": 633.69,
-      "em_2sigma_pts": 1267.39,
-      "em_pct": 1.01,
+      "em_1sigma_pts": 620.93,
+      "em_2sigma_pts": 1241.86,
+      "em_pct": 0.99,
       "range_1sigma": [
-        62289.81,
-        63557.19
+        62130.47,
+        63372.33
       ],
       "range_2sigma": [
-        61656.11,
-        64190.89
+        61509.54,
+        63993.26
       ],
-      "summary_str": "\u00b1633.7 pts (\u20b962290 - \u20b963557)"
+      "summary_str": "\u00b1620.9 pts (\u20b962130 - \u20b963372)"
     },
     "no_trade_eval": {
       "is_no_trade": false,
@@ -1547,25 +1580,25 @@
         "name": "BANKNIFTY Bull Put Credit Spread (Theta Harvest)",
         "type": "THETA CREDIT SPREAD",
         "legs": [
-          "SELL BANKNIFTY 62700 PE",
-          "BUY BANKNIFTY 62500 PE (Hedge)"
+          "SELL BANKNIFTY 62600 PE",
+          "BUY BANKNIFTY 62400 PE (Hedge)"
         ],
-        "entry_spot": 62923.5,
-        "sl_spot": "Spot Close < \u20b962700",
+        "entry_spot": 62751.4,
+        "sl_spot": "Spot Close < \u20b962600",
         "target1_spot": "Full Premium Decay at Expiry",
         "max_profit": "Net Credit Received",
         "max_loss": "Defined Difference (\u20b9200 - Credit)",
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST",
         "win_prob": "82%",
-        "rationale": "Rangebound market (PCR: 0.98). Collects time decay as long as BANKNIFTY stays above \u20b962700.",
+        "rationale": "Rangebound market (PCR: 0.98). Collects time decay as long as BANKNIFTY stays above \u20b962600.",
         "win_score": 82.0,
         "greeks": {
-          "net_delta": 0.064,
-          "net_gamma": -1e-05,
-          "net_theta": 1.15,
-          "net_vega": -1.93,
-          "implied_volatility_pct": 13.6
+          "net_delta": 0.066,
+          "net_gamma": -2e-05,
+          "net_theta": 0.86,
+          "net_vega": -1.68,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "BANKNIFTY",
@@ -1584,12 +1617,12 @@
         "name": "BANKNIFTY Iron Butterfly (Hedged Short Straddle)",
         "type": "HEDGED STRADDLE",
         "legs": [
-          "SELL BANKNIFTY 62900 CE",
-          "SELL BANKNIFTY 62900 PE",
-          "BUY BANKNIFTY 63200 CE (Hedge)",
-          "BUY BANKNIFTY 62600 PE (Hedge)"
+          "SELL BANKNIFTY 62800 CE",
+          "SELL BANKNIFTY 62800 PE",
+          "BUY BANKNIFTY 63100 CE (Hedge)",
+          "BUY BANKNIFTY 62500 PE (Hedge)"
         ],
-        "entry_spot": 62923.5,
+        "entry_spot": 62751.4,
         "sl_spot": "Upper/Lower Wing Touch",
         "target1_spot": "Max Decay at Center ATM Strike",
         "max_profit": "Max Net Premium Collected",
@@ -1597,14 +1630,14 @@
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST",
         "win_prob": "78%",
-        "rationale": "Sideways consolidation regime with low VIX (13.6). Harvests dual Theta decay on both Call and Put legs.",
+        "rationale": "Sideways consolidation regime with low VIX (13.4). Harvests dual Theta decay on both Call and Put legs.",
         "win_score": 78.0,
         "greeks": {
           "net_delta": -0.001,
           "net_gamma": -1e-05,
-          "net_theta": 2.08,
-          "net_vega": -2.17,
-          "implied_volatility_pct": 13.6
+          "net_theta": 2.13,
+          "net_vega": -2.27,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "BANKNIFTY",
@@ -1623,26 +1656,26 @@
         "name": "BANKNIFTY Bull Call Spread",
         "type": "HEDGED DEBIT SPREAD",
         "legs": [
-          "BUY BANKNIFTY 63000 CE",
-          "SELL BANKNIFTY 63300 CE (Hedge)"
+          "BUY BANKNIFTY 62800 CE",
+          "SELL BANKNIFTY 63100 CE (Hedge)"
         ],
-        "entry_spot": 62923.5,
-        "sl_spot": "Spot Close < VWAP (\u20b962923.50)",
+        "entry_spot": 62751.4,
+        "sl_spot": "Spot Close < VWAP (\u20b962751.40)",
         "target1_spot": "70-80% of Max Spread Width (\u20b9225 Pts Gain)",
         "max_profit": "Fixed Spread Width (\u20b9300 Points)",
         "max_loss": "Fixed Net Premium Paid",
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST (Exit all long option legs)",
-        "invalidation_level": 62797.65,
+        "invalidation_level": 62625.9,
         "win_prob": "76%",
         "rationale": "\ud83d\udcca Consolidating / Price Action Normal Breakout + Sideways Regime (Hedged against Theta Decay, PCR: 0.98)",
         "win_score": 76.0,
         "greeks": {
-          "net_delta": 0.099,
-          "net_gamma": 1e-05,
-          "net_theta": -2.06,
-          "net_vega": 0.99,
-          "implied_volatility_pct": 13.6
+          "net_delta": 0.102,
+          "net_gamma": 0.0,
+          "net_theta": -1.91,
+          "net_vega": 0.83,
+          "implied_volatility_pct": 13.4
         },
         "margin_info": {
           "index_name": "BANKNIFTY",
@@ -1662,97 +1695,71 @@
   "intraday_stocks": {
     "long_setups": [
       {
-        "symbol": "BHARTIARTL",
+        "symbol": "ULTRACEMCO",
         "action": "BUY (LONG)",
-        "close": 2011.0,
-        "vwap": 2008.11,
-        "orb_high": 2007.8,
-        "sl": 1994.91,
-        "t1": 2030.31,
-        "t2": 2043.18,
-        "rsi": 52.7,
+        "close": 11824.0,
+        "vwap": 11769.74,
+        "orb_high": 11781.0,
+        "sl": 11729.41,
+        "t1": 11937.51,
+        "t2": 12013.18,
+        "rsi": 62.8,
+        "vol_exp": 2.5,
+        "pattern": "\ud83d\udcca Consolidating / Price Action Normal"
+      },
+      {
+        "symbol": "POWERGRID",
+        "action": "BUY (LONG)",
+        "close": 268.5,
+        "vwap": 267.31,
+        "orb_high": 267.0,
+        "sl": 266.35,
+        "t1": 271.08,
+        "t2": 272.8,
+        "rsi": 54.5,
+        "vol_exp": 2.1,
+        "pattern": "\ud83d\udd34 Double Top (M Pattern Breakdown)"
+      },
+      {
+        "symbol": "AXISBANK",
+        "action": "BUY (LONG)",
+        "close": 1399.8,
+        "vwap": 1390.43,
+        "orb_high": 1399.4,
+        "sl": 1388.6,
+        "t1": 1413.24,
+        "t2": 1422.2,
+        "rsi": 79.2,
         "vol_exp": 1.5,
-        "pattern": "\ud83d\udfe2 Bullish Engulfing (Reversal Setup)"
+        "pattern": "\ud83d\udfe2 Hammer Pattern (Demand Reversal at Support)"
       },
       {
         "symbol": "TITAN",
         "action": "BUY (LONG)",
-        "close": 4753.0,
-        "vwap": 4710.74,
-        "orb_high": 4670.8,
-        "sl": 4670.8,
-        "t1": 4851.64,
-        "t2": 4917.4,
-        "rsi": 84.0,
+        "close": 4798.4,
+        "vwap": 4772.11,
+        "orb_high": 4772.1,
+        "sl": 4760.01,
+        "t1": 4844.46,
+        "t2": 4875.17,
+        "rsi": 65.2,
         "vol_exp": 1.2,
-        "pattern": "\ud83d\udcca Consolidating / Price Action Normal"
+        "pattern": "\u26a1 Volatility Contraction (VCP) Momentum Expansion"
       }
     ],
     "short_setups": [
       {
-        "symbol": "ULTRACEMCO",
+        "symbol": "ADANIENT",
         "action": "SHORT SELL",
-        "close": 11754.0,
-        "vwap": 11770.84,
-        "orb_low": 11916.0,
-        "sl": 11916.0,
-        "t1": 11559.6,
-        "t2": 11430.0,
-        "rsi": 45.0,
-        "vol_exp": 2.6,
+        "close": 2263.8,
+        "vwap": 2269.53,
+        "orb_low": 2265.2,
+        "sl": 2281.91,
+        "t1": 2242.07,
+        "t2": 2227.58,
+        "rsi": 43.4,
+        "vol_exp": 1.7,
         "pattern": "\ud83d\udcca Consolidating / Price Action Normal"
-      },
-      {
-        "symbol": "TCS",
-        "action": "SHORT SELL",
-        "close": 2505.0,
-        "vwap": 2508.85,
-        "orb_low": 2506.0,
-        "sl": 2525.04,
-        "t1": 2480.95,
-        "t2": 2464.92,
-        "rsi": 46.4,
-        "vol_exp": 2.4,
-        "pattern": "\ud83d\udfe2 Double Bottom (W Pattern Breakout)"
-      },
-      {
-        "symbol": "RELIANCE",
-        "action": "SHORT SELL",
-        "close": 1231.0,
-        "vwap": 1234.3,
-        "orb_low": 1236.5,
-        "sl": 1240.85,
-        "t1": 1219.18,
-        "t2": 1211.3,
-        "rsi": 27.2,
-        "vol_exp": 2.2,
-        "pattern": "\ud83d\udcca Consolidating / Price Action Normal"
-      },
-      {
-        "symbol": "JSWSTEEL",
-        "action": "SHORT SELL",
-        "close": 1305.4,
-        "vwap": 1306.5,
-        "orb_low": 1310.5,
-        "sl": 1315.84,
-        "t1": 1292.87,
-        "t2": 1284.51,
-        "rsi": 42.6,
-        "vol_exp": 2.0,
-        "pattern": "\ud83d\udfe2 Bullish Engulfing (Reversal Setup)"
-      },
-      {
-        "symbol": "TATASTEEL",
-        "action": "SHORT SELL",
-        "close": 160.6,
-        "vwap": 161.23,
-        "orb_low": 161.54,
-        "sl": 161.88,
-        "t1": 159.06,
-        "t2": 158.03,
-        "rsi": 35.6,
-        "vol_exp": 1.9,
-        "pattern": "\ud83d\udfe2 Hammer Pattern (Demand Reversal at Support)"
       }
     ]
   }
