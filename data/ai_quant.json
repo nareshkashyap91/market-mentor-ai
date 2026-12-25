@@ -1,5 +1,5 @@
 {
-  "timestamp": "24-Dec-2026 11:23 PM",
+  "timestamp": "25-Dec-2026 03:27 PM",
   "data_type": "LIVE_DATA",
   "relative_strength_vs_nifty": {
     "relative_strength_score": 1.7,
@@ -10,7 +10,7 @@
   "smc_liquidity_sweep_analysis": {
     "smc_status": "SMC UPPER LIQUIDITY SWEEP DETECTED (RETAIL BUY BAIT)",
     "smc_signal": "BEARISH REVERSAL",
-    "order_block_zone": "\u20b925313.88 - \u20b925288.61",
+    "order_block_zone": "\u20b925314.18 - \u20b925288.91",
     "is_valid_setup": false,
     "upper_wick": 50.53,
     "lower_wick": 50.53
@@ -39,8 +39,8 @@
     "precision_score": 50,
     "is_trade_allowed": false,
     "dist_vwap_atr": 0.0,
-    "orb_high": 25313.87630859375,
-    "orb_low": 25212.82291015625
+    "orb_high": 25314.17769140625,
+    "orb_low": 25213.12308984375
   },
   "adaptive_risk_regime": {
     "adaptive_risk_pct": 0.5,
@@ -63,7 +63,7 @@
   },
   "trade_journal_ui_analytics": {
     "equity_curve": {
-      "timestamp": "24-Dec-2026 11:23 PM",
+      "timestamp": "25-Dec-2026 03:27 PM",
       "initial_capital": 100000.0,
       "current_balance": 126500.0,
       "total_net_pnl_inr": 26500.0,
@@ -140,7 +140,7 @@
     "journal_summary_formatted": "REALIZED P&L: +\u20b926,500 | WIN RATE: 75.0%"
   },
   "premarket_cues_analytics": {
-    "timestamp": "24-Dec-2026 08:30 AM",
+    "timestamp": "25-Dec-2026 08:30 AM",
     "gift_nifty_pts": 85.0,
     "nasdaq_fut_pct": 0.92,
     "dow_fut_pct": 0.45,
@@ -152,7 +152,7 @@
     "premarket_summary": "GIFT NIFTY: +85 PTS | GAP EXPECTATION: GAP UP (+40 TO +100 PTS) | BIAS: MODERATELY BULLISH OPENING"
   },
   "sector_rotation_analytics": {
-    "timestamp": "24-Dec-2026 05:53 PM",
+    "timestamp": "25-Dec-2026 09:57 AM",
     "top_sector": "Nifty IT",
     "lagging_sector": "Nifty Infra",
     "is_simulated": true,
@@ -179,7 +179,7 @@
       "breadth_status": "\ud83d\udfe1 SIDEWAYS MIXED BREADTH"
     },
     "gamma_exposure_analytics": {
-      "timestamp": "24-Dec-2026 11:23 PM",
+      "timestamp": "25-Dec-2026 03:27 PM",
       "net_gex_crores": 17329.5,
       "total_call_gex_crores": 68646.6,
       "total_put_gex_crores": 51317.1,
@@ -187,12 +187,12 @@
       "zero_gamma_flip_level": 25525.0,
       "max_gex_strike": 25400.0,
       "max_gex_strike_side": "CALL",
-      "pinning_probability": "52% (heuristic: spot \u20b925,280 vs pin \u20b925,400, 5d to expiry, exp. move \u00b1\u20b9269)",
+      "pinning_probability": "53% (heuristic: spot \u20b925,280 vs pin \u20b925,400, 4d to expiry, exp. move \u00b1\u20b9241)",
       "spot": 25280.4,
       "expiry_date": "2026-12-29",
-      "days_to_expiry": 5,
+      "days_to_expiry": 4,
       "atm_iv": 9.09,
-      "expected_move_till_expiry": 269.0,
+      "expected_move_till_expiry": 240.6,
       "total_call_oi": 3888426,
       "total_put_oi": 2500646,
       "pcr": 0.64,
@@ -372,7 +372,7 @@
     ]
   },
   "backtest_analytics_ui": {
-    "timestamp": "24-Dec-2026 11:23 PM",
+    "timestamp": "25-Dec-2026 03:27 PM",
     "strategy_name": "AI Options Quant Strategy",
     "period_days": 252,
     "initial_capital": 100000.0,
@@ -390,29 +390,29 @@
     "backtest_summary": "WIN RATE: 78.38% | PROFIT: +\u20b9142,850 (+142.85%) | PROFIT FACTOR: 3.18 | MAX DD: -4.18%"
   },
   "fii_dii_flow": {
-    "timestamp": "24-Dec-2026 11:23 PM",
-    "as_of_date": "23-Dec-2026",
-    "fii_cash_net_cr": 14.4,
-    "dii_cash_net_cr": 160.5,
-    "total_net_cr": 174.9,
+    "timestamp": "25-Dec-2026 03:27 PM",
+    "as_of_date": "24-Dec-2026",
+    "fii_cash_net_cr": -1855.2,
+    "dii_cash_net_cr": 2211.2,
+    "total_net_cr": 356.0,
     "fii_futures_long_ratio": null,
-    "fii_options_bias": "NET SHORT INDEX OPTIONS (-\u20b91,796 Cr premium)",
+    "fii_options_bias": "NET LONG INDEX OPTIONS (+\u20b9914 Cr premium)",
     "institutional_sentiment": "NEUTRAL / MIXED",
     "institutional_score": 50,
-    "formatted_summary": "FII: +\u20b914 Cr | DII: +\u20b9160 Cr | Net: +\u20b9175 Cr (as of 23-Dec-2026)",
+    "formatted_summary": "FII: -\u20b91,855 Cr | DII: +\u20b92,211 Cr | Net: +\u20b9356 Cr (as of 24-Dec-2026)",
     "is_simulated": false,
     "simulated_components": [],
     "unavailable_components": [
       "fii_futures_long_ratio (no source reachable \u2014 omitted, not fabricated)"
     ],
     "data_source": "ET_MARKETS (fii-dii-activity page) + ET_MARKETS (fii-fno page)",
-    "fii_cash_net_7d_cr": -7823.5,
-    "dii_cash_net_7d_cr": 10995.8,
-    "fii_cash_net_30d_cr": 15452.6,
-    "dii_cash_net_30d_cr": 42740.0,
-    "fii_index_futures_net_cr": -328.0,
-    "fii_index_options_net_cr": -1796.0,
-    "fno_as_of_date": "23-Dec-2026"
+    "fii_cash_net_7d_cr": -13804.8,
+    "dii_cash_net_7d_cr": 13357.8,
+    "fii_cash_net_30d_cr": 9118.4,
+    "dii_cash_net_30d_cr": 40932.5,
+    "fii_index_futures_net_cr": -807.0,
+    "fii_index_options_net_cr": 914.0,
+    "fno_as_of_date": "24-Dec-2026"
   },
   "nifty_volume_profile": {
     "poc": 25262.98,
@@ -467,13 +467,15 @@
     "research_tag": "AI QUANT EXECUTIVE RESEARCH SYNTHESIS"
   },
   "data_quality": {
-    "is_valid": true,
+    "is_valid": false,
     "data_type": "LIVE_DATA",
-    "is_stale": false,
-    "stale_minutes": 488.4,
-    "anomalies": [],
+    "is_stale": true,
+    "stale_minutes": 1452.4,
+    "anomalies": [
+      "Data is stale (1452.4m old > 15m threshold)"
+    ],
     "clean_rows": 125,
-    "status_summary": "PASSED (LIVE_DATA | Freshness: 488.4m)"
+    "status_summary": "STALE_WARNING (LIVE_DATA | Freshness: 1452.4m)"
   },
   "backtest_metrics": {
     "cagr_pct": -2.1,
@@ -489,10 +491,10 @@
     "id": 1,
     "initial_capital": 100000.0,
     "current_balance": 100000.0,
-    "allocated_margin": 526500.0,
+    "allocated_margin": 534000.0,
     "realized_pnl": 0.0,
     "unrealized_pnl": 0.0,
-    "total_trades": 351,
+    "total_trades": 356,
     "net_portfolio_value": 100000.0,
     "formatted_balance": "\u20b9100,000.00"
   },
@@ -1348,33 +1350,35 @@
     }
   ],
   "nifty": {
-    "spot": 25263.35,
-    "vwap": 25263.35,
+    "spot": 25263.65,
+    "vwap": 25263.65,
     "regime": "\ud83d\udfe1 SIDEWAYS_RANGEBOUND",
     "adx": 35.3,
     "trend_intensity": "STRONG TREND",
     "volatility_percentile": 18.0,
     "confidence_score": 75.0,
     "expected_move": {
-      "dte_days": 0.5,
-      "em_1sigma_pts": 118.7,
-      "em_2sigma_pts": 237.41,
-      "em_pct": 0.47,
+      "dte_days": 6.0,
+      "em_1sigma_pts": 411.2,
+      "em_2sigma_pts": 822.41,
+      "em_pct": 1.63,
       "range_1sigma": [
-        25144.65,
-        25382.05
+        24852.45,
+        25674.86
       ],
       "range_2sigma": [
-        25025.94,
-        25500.76
+        24441.24,
+        26086.06
       ],
-      "summary_str": "\u00b1118.7 pts (\u20b925145 - \u20b925382)"
+      "summary_str": "\u00b1411.2 pts (\u20b924852 - \u20b925675)"
     },
     "no_trade_eval": {
-      "is_no_trade": false,
-      "trade_status": "ACTIVE QUANT SIGNALS",
-      "reasons": [],
-      "summary": "Market Conditions Optimal for Execution"
+      "is_no_trade": true,
+      "trade_status": "NO TRADE (CAPITAL PROTECTION ACTIVE)",
+      "reasons": [
+        "STALE DATA: "
+      ],
+      "summary": "STALE DATA: "
     },
     "pattern": "\ud83d\udcca Consolidating / Price Action Normal",
     "pcr": 1.05,
@@ -1386,7 +1390,7 @@
           "SELL NIFTY 25150 PE",
           "BUY NIFTY 25050 PE (Hedge)"
         ],
-        "entry_spot": 25263.35,
+        "entry_spot": 25263.65,
         "sl_spot": "Spot Close < \u20b925150",
         "target1_spot": "Full Premium Decay at Expiry",
         "max_profit": "Net Credit Received",
@@ -1397,10 +1401,10 @@
         "rationale": "Rangebound market (PCR: 1.05). Collects time decay as long as NIFTY stays above \u20b925150.",
         "win_score": 82.0,
         "greeks": {
-          "net_delta": 0.082,
+          "net_delta": 0.081,
           "net_gamma": -8e-05,
-          "net_theta": 0.79,
-          "net_vega": -1.27,
+          "net_theta": 0.78,
+          "net_vega": -1.28,
           "implied_volatility_pct": 12.7
         },
         "margin_info": {
@@ -1425,7 +1429,7 @@
           "BUY NIFTY 25400 CE (Hedge)",
           "BUY NIFTY 25100 PE (Hedge)"
         ],
-        "entry_spot": 25263.35,
+        "entry_spot": 25263.65,
         "sl_spot": "Upper/Lower Wing Touch",
         "target1_spot": "Max Decay at Center ATM Strike",
         "max_profit": "Max Net Premium Collected",
@@ -1438,7 +1442,7 @@
         "greeks": {
           "net_delta": -0.005,
           "net_gamma": -9e-05,
-          "net_theta": 1.37,
+          "net_theta": 1.38,
           "net_vega": -1.52,
           "implied_volatility_pct": 12.7
         },
@@ -1462,21 +1466,21 @@
           "BUY NIFTY 25300 CE",
           "SELL NIFTY 25450 CE (Hedge)"
         ],
-        "entry_spot": 25263.35,
-        "sl_spot": "Spot Close < VWAP (\u20b925263.35)",
+        "entry_spot": 25263.65,
+        "sl_spot": "Spot Close < VWAP (\u20b925263.65)",
         "target1_spot": "70-80% of Max Spread Width (\u20b9112 Pts Gain)",
         "max_profit": "Fixed Spread Width (\u20b9150 Points)",
         "max_loss": "Fixed Net Premium Paid",
         "max_capital_allocation": "40% (Sideways Regime Filter)",
         "time_cutoff": "3:00 PM IST (Exit all long option legs)",
-        "invalidation_level": 25212.82,
+        "invalidation_level": 25213.12,
         "win_prob": "76%",
         "rationale": "\ud83d\udcca Consolidating / Price Action Normal Breakout + Sideways Regime (Hedged against Theta Decay, PCR: 1.05)",
         "win_score": 76.0,
         "greeks": {
-          "net_delta": 0.132,
+          "net_delta": 0.131,
           "net_gamma": 5e-05,
-          "net_theta": -1.29,
+          "net_theta": -1.28,
           "net_vega": 0.78,
           "implied_volatility_pct": 12.7
         },
@@ -1504,25 +1508,27 @@
     "volatility_percentile": 18.0,
     "confidence_score": 75.0,
     "expected_move": {
-      "dte_days": 0.5,
-      "em_1sigma_pts": 295.61,
-      "em_2sigma_pts": 591.22,
-      "em_pct": 0.47,
+      "dte_days": 6.0,
+      "em_1sigma_pts": 1024.02,
+      "em_2sigma_pts": 2048.04,
+      "em_pct": 1.63,
       "range_1sigma": [
-        62618.34,
-        63209.56
+        61889.93,
+        63937.97
       ],
       "range_2sigma": [
-        62322.73,
-        63505.17
+        60865.91,
+        64961.99
       ],
-      "summary_str": "\u00b1295.6 pts (\u20b962618 - \u20b963210)"
+      "summary_str": "\u00b11024.0 pts (\u20b961890 - \u20b963938)"
     },
     "no_trade_eval": {
-      "is_no_trade": false,
-      "trade_status": "ACTIVE QUANT SIGNALS",
-      "reasons": [],
-      "summary": "Market Conditions Optimal for Execution"
+      "is_no_trade": true,
+      "trade_status": "NO TRADE (CAPITAL PROTECTION ACTIVE)",
+      "reasons": [
+        "STALE DATA: "
+      ],
+      "summary": "STALE DATA: "
     },
     "pattern": "\ud83d\udcca Consolidating / Price Action Normal",
     "pcr": 0.98,
